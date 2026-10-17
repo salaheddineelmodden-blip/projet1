@@ -26,11 +26,7 @@
                 <label><b>Age:</b></label>
                          <input type="number" required><br><br>
                 <label><b>Password:</b></label>
-                         <input type="password" placeholder="password" required><br><br>    
-                
-                         <input type="submit" value="enregistre"  >
-                         <input type="reset">
-        </span> </div>
+                         <input type="password" placeholder="password" required><br><br>  
 </fieldset>
 <fieldset class="pop">
 <div>
