@@ -9,7 +9,7 @@
 <body>
     
     <font align="center" color="blue">
-<h1><b>Bienvenue dans notre site(MESSAGE IMPORTANT pour les developpeurs !!! on doit utiliser tous la meme structures pour faire les sites d'acceuil, regarder ce que Salah a fait et utilisez son css pour la page d'acceuil ceux ou il y a écrit "1ac")</b><br>
+<h1><b>Bienvenue dans notre site(MESSAGE IMPORTANT pour les developpeurs !!! on doit utiliser tous la meme structures pour faire les sites d'accueil, regarder ce que Salah a fait et utilisez son css pour la page d'accueil celui ou il y a écrit "1ac")</b><br>
      <button>savoir plus</button><select>
         <option value="">lien</option>
         </select>
