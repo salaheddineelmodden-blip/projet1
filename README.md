@@ -7,16 +7,17 @@
     <link rel="stylesheet" href="projet index .css">
 </head>
 <body>
+    
     <font align="center" color="blue">
-<h1><b>bievenue dans notre site</b><br>
+<h1><b>Bienvenue dans notre site(MESSAGE IMPORTANT pour les developpeurs !!! on doit utiliser tous la meme structures pour faire les sites d'acceuil, regarder ce que Salah a fait et utilisez son css pour la page d'acceuil )</b><br>
      <button>savoir plus</button><select>
         <option value="">lien</option>
         </select>
 </h1>
     </font>
 <fieldset class="pop">
-   <div id="box1"> <span class="slh"><b>inscrire</b></span ><br>
-    <button id="hy">login</button></div>
+   <div id="box1"> <span class="slh"><b>Inscrire</b></span ><br>
+    <button id="hy">Login</button></div>
         <div id="box"><span class="open"><label ><b>Prenom:</b></label>
              <input type="text" placeholder="prenom" required><br><br>
                 <label><b>Nom:</b></label>
