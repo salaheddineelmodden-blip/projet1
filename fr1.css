@@ -9,7 +9,7 @@ body{
     display: flex;
 
 }
-a{
+.anc{
     padding-right: 6px;
     color: orangered;
     float: right;
@@ -67,4 +67,12 @@ video{
 .sum{
     font-size: 19px;
     color: goldenrod;
+}
+a{color: rgb(255, 242, 0);
+ padding-left: 90px;}
+.im{
+    margin-left: auto;
+    padding-top: 29px;
+    gap: 90px 80px;
+
 }
