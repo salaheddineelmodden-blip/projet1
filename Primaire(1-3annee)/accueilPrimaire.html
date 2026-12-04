@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>École primaire</title>
+
+    <style>
+    * {
+            margin: 0;
+            padding: 0;
+        }
+        
+        #article00{
+            border: solid black 1px;
+            width: 100%;
+            height: 70px;
+            position: relative;
+            display: flex;
+            color: white;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(0, 0, 0);
+            gap: 30px;
+            background-position: center;
+        }
+       
+
+        #article0 {
+            border: solid black 1px;
+            width: 100%;
+            height: 300px;
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmtBKmJFlHVdGKEomxLsl12KkucBbp7PXE6so1JKSuXA&s=10");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        #h11 {
+            color: grey;
+        }
+
+        body {
+            background-color: black;
+            overflow-x: hidden;
+        }
+
+        #article1 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: 427px;
+        }
+
+        #article2 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        #td1 {
+            width: 70%;
+            vertical-align: top;
+        }
+
+        #td2 {
+            width: 30%;
+            vertical-align: top;
+        }
+
+        #h22 {
+            color: orange;
+            margin-left: 20px;
+        }
+
+        #ul1 {
+            color: white;
+            margin-left: 180px;
+            padding-top: 50px;
+        }
+
+        #ul1 li {
+            line-height: 40px;
+        }
+
+        a {
+            color: rgb(209, 240, 3);
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: aqua;
+        }
+
+        h2 {
+            margin-left: 100px;
+            color: green;
+        }
+
+        #h33 {
+            color: red;
+            margin-left: 20px;
+        }
+
+        .matiere {
+            background-color: rgb(11, 68, 117);
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 15px;
+            color: white;
+        }
+
+        #table2 {
+            width: 100%;
+            border-spacing: 0 15px;
+        }
+
+        h3 {
+            margin-left: 270px;
+            color: red;
+        }
+
+        .slider {
+            display: flex;
+            width: 300%;
+            transition: transform 0.7s ease;
+        }
+
+        .page {
+            flex: 33.3%;
+            width: 33.3%;
+            box-sizing: border-box;
+        }
+
+    </style>
+</head>
+<body>
+<header>
+    <img src="logo.jpeg" alt="" width="15%">
+   
+    <nav id="article00">
+            
+            <a href="#article0" id="a1">Accueil</a>|
+            <a href="#" id="a1">1ère année</a>|
+            <a href="#5em" id="a1">2ème année</a>|
+            <a href="#6em" id="a1">3ème année</a>
+    </nav>
+</header>
+
+    <article id="article0">
+        <h1 id="h11">Bienvenue chers élèves</h1>
+    </article>
+
+    <div class="slider" id="slider">
+
+        <div class="page">
+
+            <table>
+                <tr>
+
+                    <td id="td1">
+
+                        <article id="article1">
+
+                            <h1 id="h22">1ere année primaire</h1>
+
+                            <ul type="disque" id="ul1">
+                                <li>Mathématiques</li>
+                                <li>Français</li>
+                                <li>اللغة العربية </li>
+                                <li>Activités scientifiques</li>
+                                <li>Activités scientifiques</li>
+                               <li>الاجتماعيات</li>
+                               <li>التربية الإسلامية </li>
+                            </ul>
+
+                        </article>
+
+                    </td>
+
+
+                    <td id="td2">
+
+                        <article id="article2">
+                            <h1 id="h33">1ere année :</h1>
+                        </article>
+
+                        <table id="table2">
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_ma.html">- Mathématiques</a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_is.html"> التربية الإسلامية - </a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_fr.html">- Français</a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_ar.html">اللغة العربية</a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_pl.html">الاجتماعيات-</a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_sci.html">-Activités scientifiques </a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                        </table>
+
+                    </td>
+
+                </tr>
+            </table>
+
+        </div>
+
+
+        <div class="page" id="5em">
+
+            <table>
+                <tr>
+
+                    <td id="td1">
+
+                        <article id="article1">
+
+                            <h1 id="h22">. 2ème année primaire</h1>
+
+                            <ul type="disque" id="ul1">
+                                <li>Mathématiques</li>
+                                <li>Français</li>
+                                <li>اللغة العربية </li>
+                                <li>Activités scientifiques</li>
+                                <li>Activités scientifiques</li>
+                               <li>الاجتماعيات</li>
+                               <li>التربية الإسلامية </li>
+                            </ul>
+
+                        </article>
+
+                    </td>
+
+
+                    <td id="td2">
+
+                        <article id="article2">
+                            <h1 id="h33">2ème année :</h1>
+                        </article>
+
+                        <table id="table2">
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_ma.html">- Mathématiques</a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_is.html"> التربية الإسلامية - </a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_fr.html">- Français</a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_ar.html">اللغة العربية</a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_pl.html">الاجتماعيات-</a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_sci.html">-Activités scientifiques </a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                        </table>
+
+                    </td>
+
+                </tr>
+            </table>
+
+        </div>
+
+
+        <div class="page" id="6em">
+
+            <table>
+                <tr>
+
+                    <td id="td1">
+
+                        <article id="article1">
+
+                            <h1 id="h22">. 3ème année primaire</h1>
+
+                            <ul type="disque" id="ul1">
+                               <li>Mathématiques</li>
+                                <li>Français</li>
+                                <li>اللغة العربية </li>
+                                <li>Activités scientifiques</li>
+                                <li>Activités scientifiques</li>
+                               <li>الاجتماعيات</li>
+                               <li>التربية الإسلامية </li>
+                            </ul>
+
+                        </article>
+
+                    </td>
+
+
+                    <td id="td2">
+
+                        <article id="article2">
+                            <h1 id="h33">3ème année :</h1>
+                        </article>
+
+                        <table id="table2">
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_ma.html">- Mathématiques</a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_is.html"> التربية الإسلامية - </a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_fr.html">- Français</a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_ar.html">اللغة العربية</a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_pl.html">الاجتماعيات-</a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <article class="matiere">
+                                        <a href="1AC_sci.html">-Activités scientifiques </a>
+                                    </article>
+                                </td>
+                            </tr>
+
+                        </table>
+
+                    </td>
+
+                </tr>
+            </table>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        let page = 0;
+
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "ArrowRight") {
+
+                event.preventDefault();
+
+                if (page < 2) {
+                    page++;
+                }
+
+            }
+
+            else if (event.key === "ArrowLeft") {
+
+                event.preventDefault();
+
+                if (page > 0) {
+                    page--;
+                }
+
+            }
+
+            document.getElementById("slider").style.transform =
+                "translateX(-" + (page * 33.3333) + "%)";
+
+        });
+
+    </script>
+
+</body>
+</html>
