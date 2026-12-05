@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        #article00{
+            border: solid black 1px;
+            width: 100%;
+            height: 70px;
+            position: relative;
+            display: flex;
+            color: white;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(0, 0, 0);
+            gap: 30px;
+            background-position: center;
+        }
+
+        #article0{
+            border: solid black 1px;
+            width: 100%;
+            height: 300px;
+            background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmtBKmJFlHVdGKEomxLsl12KkucBbp7PXE6so1JKSuXA&s=10");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+        }
+
+        #h11{
+            color:grey;
+        }
+
+        body{
+            background-color: black;
+        }
+
+        #article1 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+
+        #article2 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+
+        .container {
+            display: flex;
+            width: 100%;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .side {
+            width: 70%;
+            min-width: 0;
+        }
+
+        aside {
+            width: 30%;
+            min-width: 0;
+        }
+
+        #h22{
+            color: orange;
+            margin-left: 20px;
+        }
+
+        #ul1{
+            color: white;
+            margin-left: 180px;
+        }
+
+        #ul1 li {
+            line-height: 40px;
+        }
+
+        a{
+            color: aliceblue;
+            text-decoration: none;
+        }
+
+        a:hover{
+            color: aqua;
+        }
+
+        h2{
+            margin-left: 100px;
+            color: green;
+        }
+
+        #h33{
+            color: red;
+            margin-left: 20px;
+        }
+
+        .matiere {
+            background-color: rgb(11, 68, 117);
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 15px;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        h3{
+            margin-left: 140px;
+            color: red;
+        }
+
+    </style>
+</head>
+
+<body>
+    <main>
+
+        <nav id="article00">
+            <a href="index0002.html" id="a1">Accueil</a>|
+            <a href="index0011.html" id="a1">4eme année</a>|
+            <a href="index0100.html" id="a1">5eme année</a>|
+            <a href="" id="a1">6eme année</a>
+        </nav>
+
+        <article id="article0">
+            <h1 id="h11">bienvenue cher eleves</h1>
+        </article>
+
+        <div class="container">
+
+            <div class="side">
+
+                <article id="article1">
+
+                    <h1 id="h22">. 6eme anner primer</h1>
+
+                    <h2 id="histoir2">
+                        Histoir et geogaphie :
+                    </h2>
+
+                    <h3>
+                        - دروس التاريخ :
+                    </h3>
+
+                    <ul id="ul1" type="disque">
+
+                        <li>
+                            <details>
+                                <summary>أمثل العصور التاريخية في قطار التاريخ</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الإنسان البدائي: حياته، مسكنه، أدواته</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>اكتشاف النار وتدجين الحيوانات</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>وصول الرومان ومقاومة الممالك الأمازيغية – الآثار الرومانية بالمغرب</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الفتح الإسلامي</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أدرس آثارا تاريخية: صومعتا حسان والكتبية</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>دراسة مدينة إسلامية: فاس في عهد الأدارسة نموذجا</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>المرابطون: الطرق التجارية</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>السعديون: النشأة والتوسع</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الدولة العلوية</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                    </ul>
+
+                    <h3>
+                        - دروس الجغرافيا :
+                    </h3>
+
+                    <ul id="ul1" type="disque">
+
+                        <li>
+                            <details>
+                                <summary>ما هي الجغرافية؟ بماذا تهتم؟ وما فائدتها بالنسبة لنا؟</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>جهتنا: أين تقع بالنسبة للمغرب؟ خصوصياتها ومواردها</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أتعرف تضاريس المغرب انطلاقا من الخريطة الطبغرافية وأتعلم رسم مقطع طبغرافي</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أتعرف موقع المغرب في إفريقيا والعالم</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أتعرف مناخ المغرب وأرسم مبيان للحرارة والتساقطات</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أتعرف توزيع السكان بالمغرب وأدرس الكثافة السكانية</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الزراعة واستعمال المعادن، وتطوير الأدوات وبناء القرى</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>توظيف المهارات المكتسبة: نفكر سويا في حل لمشكل متعلق بالبيئة وننظم أنشطة تحسيسية بصدده</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أدرس مشهدا ريفيا وأقوم بتمثيله وأتعرف على مشهد على صورة جوية</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أدرس نشاطا اقتصاديا: السياحة في المغرب</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أدرس مجالا ملوثا محليا / وطنيا وفي جهة أخرى من القارة الإفريقية وأقارن بينهما</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أدرس ظاهرة / مشكلة جهوية: اختيار ظاهرة تعاني منها جهتي</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                    </ul>
+
+                    <h3>
+                        - دروس التربية على المواطنة :
+                    </h3>
+
+                    <ul id="ul1" type="disque">
+
+                        <li>
+                            <details>
+                                <summary>ما هي اتفاقية حقوق الطفل؟</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>ما معنى المصلحة الفضلى؟</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>ما معنى عدم التمييز؟</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>حقي في اسم وجنسية</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>كيف أحمي نفسي بنفسي؟ كيف أحمي غيري؟</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>حقي في التربية</summary>
+                                <object data="" type="application/pdf" width="100%" height="500">
+                                    <a href="">تحميل الدرس PDF</a>
+                                </object>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+
+                    </ul>
+
+                </article>
+
+            </div>
+
+            <aside>
+
+                <article id="article2">
+                    <h1 id="h33">Matier :</h1>
+                </article>
+
+                <article class="matiere">
+                    <a href="index1000.html">- Mathematique</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index1200.html">- Education islamique</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index1100.html">- Francais</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index1300.html">- Arab</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="#histoir2">- Histoire et geographie</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index1500.html">- Activiter scientifique</a>
+                </article>
+
+            </aside>
+
+        </div>
+
+    </main>
+</body>
+</html>
