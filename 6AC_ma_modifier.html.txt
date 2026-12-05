@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        #article00{
+            border: solid black 1px;
+            width: 100%;
+            height: 70px;
+            position: relative;
+            display: flex;
+            color: white;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(0, 0, 0);
+            gap: 30px;
+            background-position: center;
+        }
+
+        #article0{
+            border: solid black 1px;
+            width: 100%;
+            height: 300px;
+            background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmtBKmJFlHVdGKEomxLsl12KkucBbp7PXE6so1JKSuXA&s=10");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+        }
+
+        #h11{
+            color:grey;
+        }
+
+        body{
+            background-color: black;
+        }
+
+        #article1 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+
+        #article2 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+
+        .container {
+            display: flex;
+            width: 100%;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .side {
+            width: 70%;
+            min-width: 0;
+        }
+
+        aside {
+            width: 30%;
+            min-width: 0;
+        }
+
+        #h22{
+            color: orange;
+            margin-left: 20px;
+        }
+
+        #ul1{
+            color: white;
+            margin-left: 180px;
+        }
+
+        #ul1 li {
+            line-height: 40px;
+        }
+
+        a{
+            color: aliceblue;
+            text-decoration: none;
+        }
+
+        a:hover{
+            color: aqua;
+        }
+
+        h2{
+            margin-left: 100px;
+            color: green;
+        }
+
+        #h33{
+            color: red;
+            margin-left: 20px;
+        }
+
+        .matiere {
+            background-color: rgb(11, 68, 117);
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 15px;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        h3{
+            margin-left: 140px;
+            color: red;
+        }
+
+    </style>
+</head>
+<body>
+    <main>
+        <nav id="article00">
+            <a href="index0002.html" id="a1">Accueil</a>|
+            <a href="index0011.html" id="a1">4eme année</a>|
+            <a href="index0100.html" id="a1">5eme année</a>|
+            <a href="" id="a1">6eme année</a>
+        </nav>
+        <article id="article0">
+            <h1 id="h11">bienvenue cher eleves</h1>
+        </article>
+        <div class="container">
+            <div class="side">
+                <article id="article1">
+                    <h1 id="h22">. 6eme anner primer</h1>
+                    <h2 id="math2">Mathematique</h2>
+                    <ul id="ul1" type="disque">
+                        <li>
+                            <details>
+                                <summary>الأعداد الصحيحة الطبيعية (الملايين والملايير)</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/alaadad-alshiha-altbiaia-almlaiin-oalmlaiir.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>مفاهيم أولية في الهندسة</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/mfahim-aolia-fi-alhndsa.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>المحسبة</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/almhsba.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد العشرية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/alaadad-alashria-1.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الزوايا</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/alzoaia.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>جمع وطرح الأعداد الصحيحة الطبيعية والعشرية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/jma-otrh-alaadad-alshiha-altbiaia-oalashria.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التوازي والتعامد</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/altoazi-oaltaamd-1.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>ضرب الأعداد الصحيحة الطبيعية والعشرية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/dhrb-alaadad-alshiha-altbiaia-oalashria.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التماثل المحوري</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/altmathl-almhori-2.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>المضاعفات و القواسم و قابلية القسمة على 2 5 3 9</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/almdhaafat-oalqoasm-oqablia-alqsma-ala-2539.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>وحدات قياس الأطوال</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/ohdat-qias-alatoal.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>القسمة الإقليدية</summary>
+                                <a href="https://www.alloschool.com/element/119196/pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>المضلعات الرباعية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/almdhlaat-alrbaaia-1.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>متوازيات الأضلاع</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/mtoaziat-aladhlaa.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الخارج العشري المضبوط والمقرب</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/alkharj-alashri-almdhbot-oalmqrb-aljza-1.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الدائرة والقرص</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/aldaira-oalqrs-3.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>قياس الكتل</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/qias-alktl-1.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>إنشاءات هندسية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/inshaaat-hndsia-aljza-1.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الكسرية</summary>
+                                <a href="https://www.alloschool.com/element/119199/pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الكسرية – التساوي</summary>
+                                <a href="https://www.alloschool.com/element/119199/pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الكسرية – الاختزال وتوحيد المقامات</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/alaadad-alksria-aljza-2-alakhtzal-otohid-almqamat.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الكسرية – المقارنة والترتيب</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/alaadad-alksria-aljza-3-almqarna-oaltrtib.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الكسرية – الجمع والطرح</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/alaadad-alksria-aljza-4-aljma-oaltrh.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الكسرية – الضرب</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/alaadad-alksria-aljza-5-aldhrb.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الكسرية – القسمة</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/alaadad-alksria-aljza-6-alqsma.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الكسرية – القيم المقربة لعدد كسري غير عشري</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/alaadad-alksria-aljza-7-alqim-almqrba-ladd-ksri-ghir-ashri.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>المثلثات</summary>
+                                <a href="https://www.alloschool.com/element/44098/pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>وحدات قياس المساحة</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/ohdat-qias-almsaha.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>حساب المحيطات ومساحات المضلعات</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/hsab-mhitat-omsahat-almdhlaat.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>حساب محيط الدائرة ومساحة القرص</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/hsab-mhit-aldaira-omsaha-alqrs.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>المساحة الجانبية والكلية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/almoshor-alqaim-oalastoana-alqaima-almsaha-aljanbia-oalklia-1.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>وحدات قياس الحجوم</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/ohdat-qias-alhjom-aljza-1-almtr-almkab-oajzaouh.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>وحدات قياس الحجوم – المتر المكعب وأجزاؤه</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/ohdat-qias-alhjom-aljza-1-almtr-almkab-oajzaouh.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>وحدات قياس الحجوم – وحدات الحجم ووحدات السعة</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/ohdat-qias-alhjom-aljza-2-ohdat-alhjm-oohdat-alsaa.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الموشور القائم والأسطوانة القائمة – حساب الحجوم</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/almoshor-alqaim-oalastoana-alqaima-hsab-alhjom-aljza-1.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التناسبية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/altnasbia-aljza-1-maaml-altnasb.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التناسبية – معامل التناسب</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/altnasbia-aljza-1-maaml-altnasb.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التناسبية – النسبة المئوية</summary>
+                                <a href="https://www.alloschool.com/element/119211/pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التناسبية – الرأسمال وسعر الفائدة</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/altnasbia-aljza-3-alrasmal-osar-alfaida.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التناسبية – سلم التصاميم والخرائط</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/altnasbia-aljza-5-slm-altsamim-oalkhrait.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التناسبية – الكتلة الحجمية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-315/altnasbia-aljza-6-alktla-alhjmia.pdf" target="_blank" rel="noopener">تحميل الدرس PDF</a>
+                                <iframe src=""></iframe>
+                            </details>
+                        </li>
+                    </ul>
+                </article>
+            </div>
+            <aside>
+                <article id="article2"><h1 id="h33">Matier :</h1></article>
+                <article class="matiere"><a href="#math2">- Mathematique</a></article>
+                <article class="matiere"><a href="">- Education islamique</a></article>
+                <article class="matiere"><a href="">- Francais</a></article>
+                <article class="matiere"><a href="">- Arab</a></article>
+                <article class="matiere"><a href="">- Histoire et geographie</a></article>
+                <article class="matiere"><a href="">- Activiter scientifique</a></article>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>
