@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        #article00 {
+            border: solid black 1px;
+            width: 100%;
+            height: 70px;
+            position: relative;
+            display: flex;
+            color: white;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(0, 0, 0);
+            gap: 30px;
+            background-position: center;
+        }
+
+        #article0 {
+            border: solid black 1px;
+            width: 100%;
+            height: 300px;
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmtBKmJFlHVdGKEomxLsl12KkucBbp7PXE6so1JKSuXA&s=10");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+        }
+
+        #h11 {
+            color: grey;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        #article1 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+
+        #article2 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+
+        .container {
+            display: flex;
+            width: 100%;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .side {
+            width: 70%;
+            min-width: 0;
+        }
+
+        aside {
+            width: 30%;
+            min-width: 0;
+        }
+
+        #h22 {
+            color: orange;
+            margin-left: 20px;
+        }
+
+        #ul1 {
+            color: white;
+            margin-left: 180px;
+        }
+
+        #ul1 li {
+            line-height: 40px;
+        }
+
+        a {
+            color: aliceblue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: aqua;
+        }
+
+        h2 {
+            margin-left: 100px;
+            color: green;
+        }
+
+        #h33 {
+            color: red;
+            margin-left: 20px;
+        }
+
+        .matiere {
+            background-color: rgb(11, 68, 117);
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 15px;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            margin-left: 140px;
+            color: red;
+        }
+
+    </style>
+</head>
+
+<body>
+    <main>
+
+        <nav id="article00">
+            <a href="index0002.html" id="a1">Accueil</a>|
+            <a href="index0011.html" id="a1">4eme année</a>|
+            <a href="index0100.html" id="a1">5eme année</a>|
+            <a href="" id="a1">6eme année</a>
+        </nav>
+
+        <article id="article0">
+            <h1 id="h11">bienvenue cher eleves</h1>
+        </article>
+
+        <div class="container">
+
+            <div class="side">
+
+                <article id="article1">
+
+                    <h1 id="h22">. 5eme anner primer</h1>
+
+                    <h2 id="francais1">
+                        Francais :
+                    </h2>
+
+                    <h3>
+                        - Cours de Grammaire :
+                    </h3>
+
+                    <ul id="ul1" type="disque">
+
+                        <li>
+                            <details>
+                                <summary>Les types de phrases</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/les-types-de-phrases.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Les+types+de+phrases+5eme+annee+primaire" target="_blank" rel="noopener">Les types de phrases</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>La phrase sans verbe</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/la-phrase-sans-verbe.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=La+phrase+sans+verbe" target="_blank" rel="noopener">La phrase sans verbe</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le Groupe Nominal Sujet (GNS)</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-groupe-nominal-sujet-gns.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+Groupe+Nominal+Sujet+GNS" target="_blank" rel="noopener">Le Groupe Nominal Sujet (GNS)</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le groupe verbal (GV)</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-groupe-verbal-gv.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+groupe+verbal+GV" target="_blank" rel="noopener">Le groupe verbal (GV)</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Les déterminants</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/les-determinants.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Les+determinants+grammaire+francaise" target="_blank" rel="noopener">Les déterminants</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>La phrase interrogative</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/la-phrase-interrogative.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=La+phrase+interrogative" target="_blank" rel="noopener">La phrase interrogative</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Expansion et réduction de la phrase</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/expansion-et-reduction-de-la-phrase.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Expansion+et+reduction+de+la+phrase" target="_blank" rel="noopener">Expansion et réduction de la phrase</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>L’adjectif qualificatif</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/ladjectif-qualificatif.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=L+adjectif+qualificatif" target="_blank" rel="noopener">L’adjectif qualificatif</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le complément d’objet direct (COD)</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-complement-dobjet-direct-cod.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+complement+d+objet+direct+COD" target="_blank" rel="noopener">Le complément d’objet direct (COD)</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le complément d’objet indirect (COI)</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-complement-dobjet-indirect-coi.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+complement+d+objet+indirect+COI" target="_blank" rel="noopener">Le complément d’objet indirect (COI)</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Les pronoms démonstratifs</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/les-pronoms-demonstratifs.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Les+pronoms+demonstratifs" target="_blank" rel="noopener">Les pronoms démonstratifs</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Les pronoms possessifs</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/les-pronoms-possessifs.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Les+pronoms+possessifs" target="_blank" rel="noopener">Les pronoms possessifs</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>La coordination</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/la-coordination.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=La+coordination+grammaire" target="_blank" rel="noopener">La coordination</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>L’adverbe de manière</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/ladverbe-de-maniere.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=L+adverbe+de+maniere" target="_blank" rel="noopener">L’adverbe de manière</a>
+                            </details>
+                        </li>
+
+                    </ul>
+
+                    <h3>
+                        - Cours de Conjugaison :
+                    </h3>
+
+                    <ul id="ul1" type="disque">
+
+                        <li>
+                            <details>
+                                <summary>Les trois groupes de verbes</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/les-trois-groupes-de-verbes.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Les+trois+groupes+de+verbes" target="_blank" rel="noopener">Les trois groupes de verbes</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Temps – terminaisons – personnes</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/temps-terminaisons-personnes.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Temps+terminaisons+personnes+conjugaison" target="_blank" rel="noopener">Temps – terminaisons – personnes</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Passé – Présent – Futur</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/passe-present-futur.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Passe+present+futur+conjugaison" target="_blank" rel="noopener">Passé – Présent – Futur</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Présent des verbes usuels</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/present-des-verbes-usuels.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Present+des+verbes+usuels" target="_blank" rel="noopener">Présent des verbes usuels</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Passé composé des verbes du 1er groupe</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/passe-compose-des-verbes-du-1er-groupe.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Passe+compose+des+verbes+du+1er+groupe" target="_blank" rel="noopener">Passé composé des verbes du 1er groupe</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Passé composé des verbes du 2ème groupe</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/passe-compose-des-verbes-du-2eme-groupe.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Passe+compose+des+verbes+du+2eme+groupe" target="_blank" rel="noopener">Passé composé des verbes du 2ème groupe</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Passé composé de quelques verbes du 3ème groupe</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/passe-compose-de-quelques-verbes-du-3eme-groupe.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Passe+compose+verbes+du+3eme+groupe" target="_blank" rel="noopener">Passé composé de quelques verbes du 3ème groupe</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Verbes pronominaux au présent de l’indicatif</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/verbes-pronominaux-au-present-de-lindicatif.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Verbes+pronominaux+au+present+de+l+indicatif" target="_blank" rel="noopener">Verbes pronominaux au présent de l’indicatif</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le futur de l’indicatif</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-futur-de-lindicatif.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+futur+de+l+indicatif" target="_blank" rel="noopener">Le futur de l’indicatif</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Etre-avoir et les verbes du 1er groupe à l’imparfait</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/etre-avoir-et-les-verbes-du-1er-groupe-a-limparfait.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Etre+avoir+verbes+1er+groupe+imparfait" target="_blank" rel="noopener">Etre-avoir et les verbes du 1er groupe à l’imparfait</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>L’imparfait des verbes pronominaux usuels</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/limparfait-des-verbes-pronominaux-usuels.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Imparfait+des+verbes+pronominaux+usuels" target="_blank" rel="noopener">L’imparfait des verbes pronominaux usuels</a>
+                            </details>
+                        </li>
+
+                    </ul>
+
+                    <h3>
+                        - Cours d’Orthographe :
+                    </h3>
+
+                    <ul id="ul1" type="disque">
+
+                        <li>
+                            <details>
+                                <summary>a – à</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/a-a.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=a+ou+a+orthographe+francaise" target="_blank" rel="noopener">a – à</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>La ponctuation</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/la-ponctuation.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=La+ponctuation+francaise" target="_blank" rel="noopener">La ponctuation</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Les féminins en [é] & [ée]</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/les-feminins-en-e-et-ee.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Les+feminins+en+e+et+ee+orthographe" target="_blank" rel="noopener">Les féminins en [é] & [ée]</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Tout – toute(s) – tous</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/tout-toute-s-tous.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Tout+toute+toutes+tous+orthographe" target="_blank" rel="noopener">Tout – toute(s) – tous</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le participe passé</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-participe-passe.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+participe+passe+orthographe" target="_blank" rel="noopener">Le participe passé</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Accord de l’adjectif</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/accord-de-ladjectif.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Accord+de+l+adjectif+qualificatif" target="_blank" rel="noopener">Accord de l’adjectif</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Mots en [eur] & [eure]</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/mots-en-eur-et-eure.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Mots+en+eur+et+eure+orthographe" target="_blank" rel="noopener">Mots en [eur] & [eure]</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Pronoms – déterminants</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/pronoms-determinants.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Pronoms+et+determinants+francais" target="_blank" rel="noopener">Pronoms – déterminants</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>[et – est] – [é – er] – [on – ont] – [son – sont]</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/et-est-e-er-on-ont-son-sont.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=et+est+e+er+on+ont+son+sont" target="_blank" rel="noopener">[et – est] – [é – er] – [on – ont] – [son – sont]</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>C’est – ces – ses</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/cest-ces-ses.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=C+est+ces+ses+orthographe" target="_blank" rel="noopener">C’est – ces – ses</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Les mots invariables</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/les-mots-invariables.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Les+mots+invariables+francais" target="_blank" rel="noopener">Les mots invariables</a>
+                            </details>
+                        </li>
+
+                    </ul>
+
+                    <h3>
+                        - Cours de Lexique :
+                    </h3>
+
+                    <ul id="ul1" type="disque">
+
+                        <li>
+                            <details>
+                                <summary>Le dictionnaire</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-dictionnaire.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+dictionnaire+lexique+francais" target="_blank" rel="noopener">Le dictionnaire</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Les homonymes</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/les-homonymes.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Les+homonymes+francais" target="_blank" rel="noopener">Les homonymes</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Les suffixes</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/les-suffixes.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Les+suffixes+francais" target="_blank" rel="noopener">Les suffixes</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Les préfixes</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/les-prefixes.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Les+prefixes+francais" target="_blank" rel="noopener">Les préfixes</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le sport</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-sport.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+sport+vocabulaire+francais" target="_blank" rel="noopener">Le sport</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Les misérables</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/les-miserables.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Les+Miserables+Victor+Hugo+resume" target="_blank" rel="noopener">Les misérables</a>
+                            </details>
+                        </li>
+
+                    </ul>
+
+                    <h3>
+                        - Pièces de théâtre éducatives :
+                    </h3>
+
+                    <ul id="ul1" type="disque">
+
+                        <li>
+                            <details>
+                                <summary>Rêve…en 2000 et quleques</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/reve-en-2000-et-quleques.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Reve+en+2000+et+quelques+piece+theatre" target="_blank" rel="noopener">Rêve…en 2000 et quleques</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Au restaurant</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/au-restaurant.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Au+restaurant+piece+de+theatre+scolaire" target="_blank" rel="noopener">Au restaurant</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Profs et élèves</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/profs-et-eleves.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Profs+et+eleves+piece+de+theatre" target="_blank" rel="noopener">Profs et élèves</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le petit prince hongrois</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-petit-prince-hongrois.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+petit+prince+hongrois+theatre" target="_blank" rel="noopener">Le petit prince hongrois</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le petit malade</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-petit-malade.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+petit+malade+piece+de+theatre" target="_blank" rel="noopener">Le petit malade</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Des parents dans l’embarras</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/des-parents-dans-lembarras.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Des+parents+dans+l+embarras+theatre" target="_blank" rel="noopener">Des parents dans l’embarras</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le moustique</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-330/le-moustique.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+moustique+piece+de+theatre+scolaire" target="_blank" rel="noopener">Le moustique</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Mauvais élève</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/mauvais-eleve.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Mauvais+eleve+piece+de+theatre" target="_blank" rel="noopener">Mauvais élève</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le loup pendu</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-loup-pendu.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+loup+pendu+piece+de+theatre" target="_blank" rel="noopener">Le loup pendu</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le dentiste avait-il une dent contre lui</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-dentiste-avait-il-une-dent-contre-lui.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+dentiste+avait+il+une+dent+contre+lui+theatre" target="_blank" rel="noopener">Le dentiste avait-il une dent contre lui</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Leçon d’orthographe</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/lecon-dorthographe.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Lecon+d+orthographe+piece+de+theatre" target="_blank" rel="noopener">Leçon d’orthographe</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le chapeau enfoncé</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-chapeau-enfonce.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+chapeau+enfonce+piece+de+theatre" target="_blank" rel="noopener">Le chapeau enfoncé</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le jeu des acteurs</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-jeu-des-acteurs.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+jeu+des+acteurs+piece+de+theatre" target="_blank" rel="noopener">Le jeu des acteurs</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>La chèvre et le loup</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/la-chevre-et-le-loup.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=La+chevre+et+le+loup+piece+de+theatre" target="_blank" rel="noopener">La chèvre et le loup</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Le petit chat têtu</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/le-petit-chat-tetu.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Le+petit+chat+tetu+piece+de+theatre" target="_blank" rel="noopener">Le petit chat têtu</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Un bandit qui retourne sa veste</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/un-bandit-qui-retourne-sa-veste.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Un+bandit+qui+retourne+sa+veste+theatre" target="_blank" rel="noopener">Un bandit qui retourne sa veste</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>L’appendicite</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/lappendicite.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=L+appendicite+piece+de+theatre" target="_blank" rel="noopener">L’appendicite</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Une voyante qui n’a pas perdu la boule!</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/une-voyante-qui-na-pas-perdu-la-boule.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Une+voyante+qui+n+a+pas+perdu+la+boule" target="_blank" rel="noopener">Une voyante qui n’a pas perdu la boule!</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Discussion</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-324/discussion.pdf" target="_blank" rel="noopener">Télécharger le cours PDF</a>
+                                <br>
+                                <a href="https://www.youtube.com/results?search_query=Discussion+piece+de+theatre+scolaire" target="_blank" rel="noopener">Discussion</a>
+                            </details>
+                        </li>
+
+                    </ul>
+
+                </article>
+
+            </div>
+
+            <aside>
+
+                <article id="article2">
+                    <h1 id="h33">Matier :</h1>
+                </article>
+
+                <article class="matiere">
+                    <a href="index0100.html">- Mathematique</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index0110.html">- Education islamique</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="#francais1">- Francais</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index0130.html">- Arab</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index0140.html">- Histoire et geographie</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index0150.html">- Activiter scientifique</a>
+                </article>
+
+            </aside>
+
+        </div>
+
+    </main>
+</body>
+</html>

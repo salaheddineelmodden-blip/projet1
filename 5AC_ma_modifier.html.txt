@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5ème année primaire - Mathématique</title>
+
+    <style>
+        #article00 {
+            border: solid black 1px;
+            width: 100%;
+            height: 70px;
+            position: relative;
+            display: flex;
+            color: white;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(0, 0, 0);
+            gap: 30px;
+            background-position: center;
+        }
+
+        #article0 {
+            border: solid black 1px;
+            width: 100%;
+            height: 300px;
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmtBKmJFlHVdGKEomxLsl12KkucBbp7PXE6so1JKSuXA&s=10");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+        }
+
+        #h11 {
+            color: grey;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        #article1 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+
+        #article2 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+
+        .container {
+            display: flex;
+            width: 100%;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .side {
+            width: 70%;
+            min-width: 0;
+        }
+
+        aside {
+            width: 30%;
+            min-width: 0;
+        }
+
+        #h22 {
+            color: orange;
+            margin-left: 20px;
+        }
+
+        #ul1 {
+            color: white;
+            margin-left: 180px;
+        }
+
+        #ul1 li {
+            line-height: 40px;
+        }
+
+        a {
+            color: aliceblue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: aqua;
+        }
+
+        h2 {
+            margin-left: 100px;
+            color: green;
+        }
+
+        #h33 {
+            color: red;
+            margin-left: 20px;
+        }
+
+        .matiere {
+            background-color: rgb(11, 68, 117);
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 15px;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            margin-left: 140px;
+            color: red;
+        }
+
+    </style>
+</head>
+<body>
+    <main>
+        <nav id="article00">
+            <a href="index0002.html" id="a1">Accueil</a> |
+            <a href="index0011.html" id="a1">4eme année</a> |
+            <a href="index0100.html" id="a1">5eme année</a> |
+            <a href="" id="a1">6eme année</a>
+        </nav>
+
+        <article id="article0">
+            <h1 id="h11">bienvenue cher eleves</h1>
+        </article>
+
+        <div class="container">
+            <div class="side">
+                <article id="article1">
+                    <h1 id="h22">. 5eme anner primer</h1>
+                    <h2 id="math1">Mathematique :</h2>
+
+                    <ul id="ul1" type="disque">
+                        <li>
+                            <details>
+                                <summary>الأعداد الصحيحة الطبيعية (الملايين والملايير)</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alshiha-altbiaia-almlaiin-oalmlaiir-tqdim-oktaba-otfkik.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الصحيحة الطبيعية (الملايين والملايير) – تقديم وكتابة وتفكيك</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alshiha-altbiaia-almlaiin-oalmlaiir-tqdim-oktaba-otfkik.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الصحيحة الطبيعية (الملايين والملايير) – مقارنة وترتيب وتأطير</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alshiha-altbiaia-almlaiin-oalmlaiir-mqarna-otrtib-otatir.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الزوايا</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alzoaia-tqdim.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الصحيحة الطبيعية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alshiha-altbiaia-almlaiin-oalmlaiir-tqdim-oktaba-otfkik.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الصحيحة الطبيعية – مجموع وجداء وفرق</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alshiha-altbiaia-mjmoa-ojdaa-ofrq.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الصحيحة الطبيعية – الخارج الصحيح والباقي</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alshiha-altbiaia-alkharj-alshih-oalbaqi.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التوازي والتعامد</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/altoazi-oaltaamd.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>المسائل – تنظيم المعلومات</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/almsail-1-tnthim-almalomat.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>قياس الزوايا</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/qias-alzoaia.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>المضاعفات والقواسم</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/almdhaafat-oalqoasm-1.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الزمان</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alzman-1-almjmoa-oalfrq.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الزمان – المجموع والفرق</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alzman-1-almjmoa-oalfrq.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الزمان – الجداء</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alzman-2-aljdaa.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>المضلعات</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/almdhlaat-1-inshaat-otarif.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>المضلعات – إنشاءات وتعريف</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/almdhlaat-1-inshaat-otarif.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>المضلعات – زوايا وإنشاءات</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/almdhlaat-2-zoaia-oinshaat.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>المضلعات – شبه المنحرف</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/almdhlaat-3-shbh-almnhrf.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد العشرية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alashria-1-qraaa-oktaba-omqarna-otrtib-otatir.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد العشرية – قراءة وكتابة ومقارنة وترتيب وتأطير</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alashria-1-qraaa-oktaba-omqarna-otrtib-otatir.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد العشرية – المجموع والفرق</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alashria-2-almjmoa-oalfrq.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد العشرية – الجداء</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alashria-3-aljdaa.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد العشرية – الخارج</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alashria-3-alkharj.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>قياس الأطوال</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/qias-alatoal.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>المثلثات – إنشاءات وتصنيف</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/almthlthat-inshaat-otsnif.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الكسرية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alksria-1-tqdim.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الكسرية – تقديم</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alksria-1-tqdim.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الكسرية – التساوي</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alksria-2-altsaoi.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الكسرية – توحيد المقامات والمقارنة</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alksria-3-tohid-almqamat-oalmqarna.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الكسرية – المجموع والفرق</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alksria-4-almjmoa-oalfrq.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الأعداد الكسرية – الجداء</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/alaadad-alksria-5-aljdaa.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التناسبية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/altnasbia-1-jdaol-otmthilat.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التناسبية – جداول وتمثيلات</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/altnasbia-1-jdaol-otmthilat.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التناسبية – النسبة المئوية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/altnasbia-2-alnsba-almioia.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التناسبية – السرعة المتوسطة</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/altnasbia-3-alsraa-almtosta.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التناسبية – سلم التصاميم والخرائط</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/altnasbia-4-slm-altsamim-oalkhrait.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الدائرة والقرص</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/aldaira-oalqrs.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>حساب المحيطات</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/hsab-almhitat.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>وحدات قياس الكتل</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/ohdat-qias-alktl.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>التماثل المحوري</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/altmathl-almhori.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>وحدات قياس المساحات</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/ohdat-qias-almsahat.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>حساب مساحات المضلعات الإعتيادية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/hsab-msahat-almdhlaat-aliatiadia.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>محيط الدائرة ومساحة القرص</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/mhit-aldaira-omsaha-alqrs.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>وحدات قياس السعة</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/ohdat-qias-alsaa.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>حل المسائل</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/hl-almsail.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>تحويل الأشكال – الإزاحة والتكبير والتصغير</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/thoil-alashkal-alizaha-oaltkbir-oaltsghir.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>المكعب ومتوازي المستطيلات – المساحة الجانبية والكلية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/almkab-omtoazi-almsttilat-almsaha-aljanbia-oalklia.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>الموشور القائم والأسطوانة القائمة – المساحة الجانبية والكلية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-321/almoshor-alqaim-oalastoana-alqaima-almsaha-aljanbia-oalklia.pdf" target="_blank" rel="noopener">فتح الدرس PDF</a>
+                                <iframe src="" title="فيديو الدرس"></iframe>
+                            </details>
+                        </li>
+                    </ul>
+                </article>
+            </div>
+
+            <aside>
+                <article id="article2">
+                    <h1 id="h33">Matier :</h1>
+                </article>
+
+                <article class="matiere"><a href="#math1">- Mathematique</a></article>
+                <article class="matiere"><a href="index0110.html">- Education islamique</a></article>
+                <article class="matiere"><a href="index0120.html">- Francais</a></article>
+                <article class="matiere"><a href="index0130.html">- Arab</a></article>
+                <article class="matiere"><a href="index0140.html">- Histoire et geographie</a></article>
+                <article class="matiere"><a href="index0150.html">- Activiter scientifique</a></article>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>
