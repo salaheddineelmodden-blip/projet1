@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>2Bac_SX</title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            background-color: #0B0D17;
+        }
+        .logo {
+            height: 80px;
+        }
+        .Mod1 {
+            background-color: #0B0D17;
+            display: flex;
+            justify-content: space-between;
+            border-style: none none none solid;
+            border-color: #120133;
+        }
+        .Mod2 {
+            display: flex;
+            gap: 70px;
+            align-items: center;
+            font-size: 20px;
+        }
+        .classification {
+            background-color: #0B0D17;
+            border-radius: 10px;
+            color: white;
+            font-size: large;
+            cursor: pointer;
+            padding: 7px;
+            border: none;
+        }
+        .classification:hover {
+            color: #400772;
+        }
+        .classification:active {
+            color: #b765ff;
+        }
+        .User {
+            height: 70px;
+            border-radius: 100px;
+            background-color: #0B0D17;
+            border: none;
+        }
+        .User:hover {
+            cursor: pointer; 
+        }
+        .User:active {
+            box-shadow: 5px 5px 5px #4d1981;
+        }
+        .logo_User {
+            height: 50px;
+            border-radius: 50%;
+            background-color: #0B0D17;
+            border: none;
+        }
+        .button {
+            display: block;
+            background-color: #0B0D17 ;
+            border-radius: 30px;
+            border-color:rgba(19, 0, 28, 0.378) ;
+            cursor: pointer;
+            margin-right: 30px;
+            box-shadow: 4px 4px 4px #140127;
+            margin-bottom: 10px;
+            color:white;
+            padding: 10px;
+
+        } 
+        .button:hover{
+            background-color: black;
+        }
+        .button:active {
+            box-shadow: 10px 10px 10px #4d1981;
+
+        }
+        .MOD30 {
+            margin-left: 100px;
+            margin-top: 100px;
+            display: inline;
+        }
+        .MOD31 {
+            padding-left:  42px;
+            padding-right:42px;   
+        }
+        .MOD32 {
+            padding-left:15px;
+            padding-right:15px;
+        }
+        .MOD33 {
+            padding-left:30px;
+            padding-right:30px;
+        }
+        .MOD34 {
+            padding-left:32px;
+            padding-right:32px;
+        }
+        .MOD35 {
+            padding-left:54px;
+            padding-right:54px;
+        }
+        .contenu {
+            flex: 1;
+            min-height: 500px;
+            border: 2px solid #29024b;
+            border-radius: 20px;
+            padding: 20px;
+            color: rgb(255, 255, 255);
+            background-color: rgb(0, 0, 0);
+            box-shadow: 10px 10px 10px #290045;
+            margin-top: 80px;
+            overscroll-behavior: contain;
+             max-height: 400px ;
+             overflow-y: auto;         
+             overscroll-behavior: contain; 
+        } 
+        .MOD66 {
+            display: flex;
+            align-items: flex-start; 
+            gap: 20px ;
+        }
+        .Titre-lessons {
+             color: white;
+             text-align: center;
+             font-size: 30px;
+             font-family: cursive, Geneva, Tahoma, sans-serif;
+        }
+        .butt-lesson {
+             position: relative;
+             display: flex;
+             align-items: center;
+             gap: 14px;
+             width: 100%;
+             padding: 14px 18px;
+             background: linear-gradient(135deg, #1e1b2e, #2a2545);
+             color: #fff;
+             font-size: 16px;
+             font-weight: 600;
+             text-align: start;
+             border: 2px solid #6d4aff;
+             border-radius: 14px;
+             cursor: pointer;
+             overflow: hidden;
+             margin-bottom: 18px;
+
+        }
+        .butt-voir {
+             position: relative;
+             display: flex;
+             align-items: center;
+             gap: 16px;
+             width: 100%;
+              padding: 16px 20px 16px 24px;
+              background: linear-gradient(120deg, #0f2027 0%, #163a44 60%, #1d5560 100%);
+             color: #eafcff;
+             font-size: 16px;
+             font-weight: 600;
+             letter-spacing: 0.2px;
+             text-align: start;
+             border: 1px solid rgba(94, 234, 212, 0.35);
+             border-radius: 18px;
+             box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+             cursor: pointer;
+             overflow: hidden;
+             margin-bottom: 18px;
+        }
+        .butt-lesson:hover {
+             transform: translateY(-3px);
+             border-color: #a78bfa;
+             box-shadow: 0 8px 20px rgba(109, 74, 255, 0.45);
+        }
+        .butt-lesson:active {
+             transform: translateY(3px);
+             box-shadow: 0 3px 8px rgba(109, 74, 255, 0.35);
+        }
+        #ARB {
+          direction: rtl;
+        }
+        .FR, .EI, .HG, .ARB {
+             display: none;
+         }
+        .FR.active, .EI.active, .HG.active, .ARB.active {
+             display: block;
+        }
+        #HG {
+            direction: rtl;
+        }
+        #EI {
+            direction: rtl;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="Mod1">
+            <img  src="../Logo_Aji Tfhm2.png" class="logo">
+            <div class="Mod2">
+               <button class="classification" id="Accueil">Accueil</button>
+                <a href="https://drive.google.com/drive/folders/1LOqtT9xD6uPKAStBVJwopEMzV6Z2jzzm?usp=sharing" class="classification">Examen National   </a>
+                <button class="User" id="User">
+                    <img src="../Logo_User.png" class="logo_User">
+                </button>
+            </div>
+        </nav>
+    </header>
+    <div class="MOD66" >
+        <div class="MOD30">
+         <button class="button" >
+            <div class="MOD31" id="MOD31">
+             <h1>Francais</h1> 
+           </div>
+         </button>
+         <button class="button" >
+            <div class="MOD32" id="MOD32">
+             <h1>التربية الإسلامية</h1> 
+           </div>
+         </button>
+         <button class="button" >
+            <div class="MOD33" id="MOD33">
+             <h1>اللغة العربية </h1> 
+           </div>
+         </button>
+         <button class="button" >
+            <div class="MOD34" id="MOD34">
+             <h1>الإجتماعيات</h1> 
+           </div>
+         </button>
+        </div> 
+        <div class="contenu" id="contenu">
+           <div class="Titre-lessons">Suivre vos cours</div> 
+           <div class="FR" id="FR">
+                <button class="butt-lesson">Cours linquistiques</button>
+                     <button class="butt-voir" id="voir1">les champs lexicaux</button>
+                     <button class="butt-voir" id="voir2">Les registres de langue</button>
+                     <button class="butt-voir" id="voir3">La focalisation ou point de vue</button>
+                     <button class="butt-voir" id="voir4">L énonciation</button>
+                     <button class="butt-voir" id="voir5">les figures de styles</button>
+                     <button class="butt-voir" id="voir6">les niveaux de langue</button>
+                     <button class="butt-voir" id="voir7">Récit et discourt</button>
+                     <button class="butt-voir" id="voir8">le discourt rapporté</button>
+                <button class="butt-lesson">La Boîte à merveilles</button>  
+                     <button class="butt-voir" id="voir9">Résumé</button>
+                     <button class="butt-voir" id="voir10">Biographie</button>
+                <button class="butt-lesson">Antigone</button>  
+                     <button class="butt-voir" id="voir11">Résumé</button>
+                     <button class="butt-voir" id="voir12">Biographie</button>
+                <button class="butt-lesson">Le dernier jour d'un condamné</button>  
+                     <button class="butt-voir" id="voir13">Résumé</button>
+                     <button class="butt-voir" id="voir14">Biographie</button>          
+           </div>
+           <div class="EI" id="EI" >
+                 <button class="butt-lesson">مدخل التزكية</button>
+                     <button class="butt-voir" id="voir15">الإيمان والغيب</button>
+                     <button class="butt-voir" id="voir16">الإيمان والعلم</button>
+                     <button class="butt-voir" id="voir17">الإيمان والفلسفة</button>
+                     <button class="butt-voir" id="voir18">الإيمان وعمارة الأرض</button>       
+                 <button class="butt-lesson">مدخل الإقتداء</button>
+                     <button class="butt-voir" id="voir19">صلح الحديبية وفتح مكة: دروس وعبر</button> 
+                     <button class="butt-voir" id="voir20">الرسول صلى الله عليه وسلم مفاوضا ومستشيرا</button> 
+                     <button class="butt-voir" id="voir21">نماذج للتأسي: عثمان بن عفان وقوة البذل والحياء</button> 
+                     <button class="butt-voir" id="voir22">الرسول صلى الله عليه وسلم في بيته</button> 
+                 <button class="butt-lesson">مدخل الإستجابة</button> 
+                     <button class="butt-voir" id="voir23">فقه الأسرة: الزواج</button> 
+                     <button class="butt-voir" id="voir24">فقه الأسرة: الطلاق</button> 
+                     <button class="butt-voir" id="voir25">فقه الأسرة: رعاية الأطفال وحقوقهم</button> 
+                     <button class="butt-voir" id="voir26">فقه الأسرة: الأسرة نواة المجتمع</button> 
+                 <button class="butt-lesson">مدخل القسط</button> 
+                     <button class="butt-voir" id="voir27">حق الله: الوفاء بالأمانة والمسؤولية</button> 
+                     <button class="butt-voir" id="voir28">حق النفس: الصبر واليقين </button> 
+                     <button class="butt-voir" id="voir29">حق الغير: العفة والحياء</button> 
+                     <button class="butt-voir" id="voir30">حق البيئة: التوسط والاعتدال في استغلال البيئة</button> 
+                 <button class="butt-lesson">مدخل الـحكمة</button>
+                     <button class="butt-voir" id="voir31">الكفاءة والاستحقاق أساس التكليف</button> 
+                     <button class="butt-voir" id="voir32">لعفو والتسامح</button> 
+                     <button class="butt-voir" id="voir33">وقاية المجتمع من تفشي الفواحش</button> 
+                     <button class="butt-voir" id="voir34">السبعة الذين يظلهم الله</button>  
+           </div>
+           <div class="HG" id="HG" >
+                <button class="butt-lesson">التاريخ</button>
+                     <button class="butt-voir" id="voir35">تقديم عام لبرنامج التاريخ: التحولات الكبرى للعالم الرأسمالي وانعكاساتها خلال القرنين 19م و20م</button>
+                     <button class="butt-voir" id="voir36">التحولات الاقتصادية والمالية والاجتماعية والفكرية في العالم في القرن 19م</button>
+                     <button class="butt-voir" id="voir37">التنافس الامبريالي واندلاع الحرب العالمية الأولى</button>
+                     <button class="butt-voir" id="voir38">اليقظة الفكرية بالمشرق العربي</button>
+                     <button class="butt-voir" id="voir39">الضغوط الاستعمارية على المغرب ومحاولات الإصلاح</button>
+                     <button class="butt-voir" id="voir40">أوروبا من نهاية الحرب العالمية الأولى إلى أزمة 1929م</button>
+                     <button class="butt-voir" id="voir41">الحرب العالمية الثانية (الأسباب والنتائج)</button>
+                     <button class="butt-voir" id="voir42">نظام الحماية بالمغرب والاستغلال الاستعماري</button>
+                     <button class="butt-voir" id="voir43">نضال المغرب من أجل تحقيق الاستقلال واستكمال الوحدة الترابية</button>
+                     <button class="butt-voir" id="voir44">ملف العولمة والتحديات الراهنة</button>
+                <button class="butt-lesson">الجغرافيا</button>
+                     <button class="butt-voir" id="voir45">مفهوم التنمية: تعدد المقاربات – التقسيمات الكبرى للعالم – خريطة التنمية</button>
+                     <button class="butt-voir" id="voir46">المجال المغربي – الموارد الطبيعية والبشرية</button>
+                     <button class="butt-voir" id="voir47">الاختيارات الكبرى لسياسة إعداد التراب الوطني</button>
+                     <button class="butt-voir" id="voir48">لتهيئة الحضرية والريفية – أزمة المدينة والريف وأشكال التدخل</button>
+                     <button class="butt-voir" id="voir49">العالم العربي – مشكل الماء وظاهرة التصحر</button>
+                     <button class="butt-voir" id="voir50">الولايات المتحدة الأمريكية قوة اقتصادية عظمى</button>
+                     <button class="butt-voir" id="voir51">الاتحاد الأوربي نحو اندماج شامل</button>
+                      <button class="butt-voir" id="voir52">لصين قوة اقتصادية صاعدة</button>
+                     <button class="butt-voir" id="voir53">ملف الشراكة بين المغرب والاتحاد الأوروبي</button>
+           </div> 
+           <div class="ARB" id="ARB" >
+                 <button class="butt-lesson">الدروس اللغوية</button>
+                     <button class="butt-voir" id="voir54">الحال</button>
+                     <button class="butt-voir" id="voir55">التمييز</button>
+                     <button class="butt-voir" id="voir56">العدد</button>
+                     <button class="butt-voir" id="voir57">الاستفهام</button>
+                     <button class="butt-voir" id="voir58">الأمر والنهي</button>
+                     <button class="butt-voir" id="voir59">التمني والنداء</button>
+                     <button class="butt-voir" id="voir60">الممنوع من الصرف</button>
+                     <button class="butt-voir" id="voir61">المصادر</button>
+                     <button class="butt-voir" id="voir62">النسبة</button>
+                     <button class="butt-voir" id="voir63">الإيجاز والإطناب</button>
+                     <button class="butt-voir" id="voir64">الطباق والمقابلة</button>
+                     <button class="butt-voir" id="voir65">الاستعارة</button>
+           </div>
+           
+        </div>       
+    </div>
+    <script>
+             const FR = document.getElementById("FR");
+             const EI = document.getElementById("EI");
+             const HG = document.getElementById("HG");
+             const ARB = document.getElementById("ARB");
+             document.getElementById("MOD31").addEventListener ("click", () => {
+                    FR.classList.add("active");
+                    EI.classList.remove("active");
+                    HG.classList.remove("active");
+                    ARB.classList.remove("active");
+              })
+            document.getElementById("MOD32").addEventListener ("click", () => {
+                    FR.classList.remove("active");
+                    EI.classList.add("active");
+                    HG.classList.remove("active");
+                    ARB.classList.remove("active");
+              })
+            document.getElementById("MOD33").addEventListener ("click", () => {
+                    FR.classList.remove("active");
+                    EI.classList.remove("active");
+                    ARB.classList.add("active");
+                    HG.classList.remove("active");
+              })    
+            document.getElementById("MOD34").addEventListener ("click", () => {
+                    FR.classList.remove("active");
+                    EI.classList.remove("active");
+                    ARB.classList.remove("active");
+                    HG.classList.add("active");
+              })
+              document.getElementById("Accueil").addEventListener("click",() =>{
+                window.location.href = "../Page_principal.html";
+            })
+            const DOSSIER_PDF = "pdf/"; 
+
+             document.addEventListener("click", (e) => {
+             const btn = e.target.closest(".butt-voir");
+             if (!btn) return;
+
+             window.open(`${DOSSIER_PDF}${btn.id}.pdf`, "_blank");
+            });
+            document.querySelectorAll(".butt-lesson").forEach((lesson) => {
+    
+    const voirs = [];
+    let next = lesson.nextElementSibling;
+    while (next && next.classList.contains("butt-voir")) {
+        voirs.push(next);
+        next = next.nextElementSibling;
+    }
+
+    
+    voirs.forEach((v) => (v.style.display = "none"));
+
+    
+    lesson.addEventListener("click", () => {
+        voirs.forEach((v) => {
+            v.style.display = v.style.display === "none" ? "flex" : "none";
+        });
+    });
+});  
+    </script>
+  </body>
+</html>
