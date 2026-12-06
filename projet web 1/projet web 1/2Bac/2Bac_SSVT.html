@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>2Bac_SSVT</title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            background-color: #0B0D17;
+        }
+        .logo {
+            height: 80px;
+        }
+        .Mod1 {
+            background-color: #0B0D17;
+            display: flex;
+            justify-content: space-between;
+            border-style: none none none solid;
+            border-color: #120133;
+        }
+        .Mod2 {
+            display: flex;
+            gap: 70px;
+            align-items: center;
+            font-size: 20px;
+        }
+        .classification {
+            background-color: #0B0D17;
+            border-radius: 10px;
+            color: white;
+            font-size: large;
+            cursor: pointer;
+            padding: 7px;
+            border: none;
+        }
+        .classification:hover {
+            color: #400772;
+        }
+        .classification:active {
+            color: #b765ff;
+        }
+        .User {
+            height: 70px;
+            border-radius: 100px;
+            background-color: #0B0D17;
+            border: none;
+        }
+        .User:hover {
+            cursor: pointer; 
+        }
+        .User:active {
+            box-shadow: 5px 5px 5px #4d1981;
+        }
+        .logo_User {
+            height: 50px;
+            border-radius: 50%;
+            background-color: #0B0D17;
+            border: none;
+        }
+        .button {
+            display: block;
+            background-color: #0B0D17 ;
+            border-radius: 30px;
+            border-color:rgba(19, 0, 28, 0.378) ;
+            cursor: pointer;
+            margin-right: 30px;
+            box-shadow: 4px 4px 4px #140127;
+            margin-bottom: 10px;
+            color:white;
+            padding: 10px;
+
+        } 
+        .button:hover{
+            background-color: black;
+        }
+        .button:active {
+            box-shadow: 10px 10px 10px #4d1981;
+
+        }
+        .MOD30 {
+            margin-left: 100px;
+            margin-top: 100px;
+            display: inline;
+        }
+        .MOD31 {
+            padding-left:16px;
+            padding-right:16px;
+           
+        }
+        .MOD32 {
+            padding-left:6px;
+            padding-right:6px;
+        }
+        .MOD33 {
+            padding-left:0px;
+            padding-right:0px;
+        }
+        .MOD34 {
+            padding-left:32px;
+            padding-right:32px;
+        }
+        .MOD35 {
+            padding-left:54px;
+            padding-right:54px;
+        }
+        .contenu {
+            flex: 1;
+            min-height: 500px;
+            border: 2px solid #29024b;
+            border-radius: 20px;
+            padding: 20px;
+            color: rgb(255, 255, 255);
+            background-color: rgb(0, 0, 0);
+            box-shadow: 10px 10px 10px #290045;
+            margin-top: 80px;
+            overscroll-behavior: contain;
+             max-height: 400px ;
+             overflow-y: auto;         
+             overscroll-behavior: contain; 
+        } 
+        .MOD66 {
+            display: flex;
+            align-items: flex-start; 
+            gap: 20px ;
+        }
+        .Titre-lessons {
+             color: white;
+             text-align: center;
+             font-size: 30px;
+             font-family: cursive, Geneva, Tahoma, sans-serif;
+        }
+        .butt-lesson {
+             position: relative;
+             display: flex;
+             align-items: center;
+             gap: 14px;
+             width: 100%;
+             padding: 14px 18px;
+             background: linear-gradient(135deg, #1e1b2e, #2a2545);
+             color: #fff;
+             font-size: 16px;
+             font-weight: 600;
+             text-align: start;
+             border: 2px solid #6d4aff;
+             border-radius: 14px;
+             cursor: pointer;
+             overflow: hidden;
+             margin-bottom: 18px;
+
+        }
+        .butt-voir {
+             position: relative;
+             display: flex;
+             align-items: center;
+             gap: 16px;
+             width: 100%;
+              padding: 16px 20px 16px 24px;
+              background: linear-gradient(120deg, #0f2027 0%, #163a44 60%, #1d5560 100%);
+             color: #eafcff;
+             font-size: 16px;
+             font-weight: 600;
+             letter-spacing: 0.2px;
+             text-align: start;
+             border: 1px solid rgba(94, 234, 212, 0.35);
+             border-radius: 18px;
+             box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+             cursor: pointer;
+             overflow: hidden;
+             margin-bottom: 18px;
+        }
+        .butt-lesson:hover {
+             transform: translateY(-3px);
+             border-color: #a78bfa;
+             box-shadow: 0 8px 20px rgba(109, 74, 255, 0.45);
+        }
+        .butt-lesson:active {
+             transform: translateY(3px);
+             box-shadow: 0 3px 8px rgba(109, 74, 255, 0.35);
+        }
+        #Philo {
+          direction: rtl;
+        }
+        .MATH, .PC, .SVT, .Philo, .Ang {
+             display: none;
+         }
+        .MATH.active, .PC.active, .SVT.active, .Philo.active, .Ang.active {
+             display: block;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="Mod1">
+            <img  src="../Logo_Aji Tfhm2.png" class="logo">
+            <div class="Mod2">
+                <button class="classification" id="Accueil">Accueil</button>
+                <a href="https://drive.google.com/drive/folders/1LOqtT9xD6uPKAStBVJwopEMzV6Z2jzzm?usp=sharing" class="classification">Examen National   </a>
+                <button class="User" id="User">
+                    <img src="../Logo_User.png" class="logo_User">
+                </button>
+            </div>
+        </nav>
+    </header>
+    <div class="MOD66" >
+        <div class="MOD30">
+         <button class="button" >
+            <div class="MOD31" id="MOD31">
+             <h1>Mathématique</h1> 
+           </div>
+         </button>
+         <button class="button" >
+            <div class="MOD32" id="MOD32">
+             <h1>Physique Chimie</h1> 
+           </div>
+         </button>
+         <button class="button" >
+            <div class="MOD33" id="MOD33">
+             <h1>Science de <br> la vie et de la terre</h1> 
+           </div>
+         </button>
+         <button class="button" >
+            <div class="MOD34" id="MOD34">
+             <h1>Philosophie</h1> 
+           </div>
+         </button>
+         <button class="button" >
+            <div class="MOD35" id="MOD35">
+             <h1>Anglais</h1> 
+           </div>
+         </button>
+        </div> 
+        <div class="contenu" id="contenu">
+           <div class="Titre-lessons">suivre vos cours</div> 
+           <div class="MATH" id="MATH">
+                <button class="butt-lesson">Limites et continuité</button>
+                 <button class="butt-voir" id="voir103">Voir le cour</button>
+                 <button class="butt-lesson">Dérivation et étude des fonctions</button>
+                 <button class="butt-voir" id="voir104">Voir le cour</button>
+                 <button class="butt-lesson">Fonction Primitives</button>
+                 <button class="butt-voir" id="voir105">Voir le cour</button>
+                 <button class="butt-lesson">Suites numériques</button>
+                 <button class="butt-voir" id="voir105">Voir le cour</button>
+                 <button class="butt-lesson">Fonctions logarithmiques</button>
+                 <button class="butt-voir" id="voir106">Voir le cour</button>
+                 <button class="butt-lesson">Fonctions exponentielles</button>
+                 <button class="butt-voir" id="voir107">Voir le cour</button>
+                 <button class="butt-lesson">Équations différentielles</button>
+                 <button class="butt-voir" id="voir108">Voir le cour</button>
+                 <button class="butt-lesson">Nombres complexes (Partie 1)</button>
+                 <button class="butt-voir" id="voir109">Voir le cour</button>
+                 <button class="butt-lesson">Nombres complexes (Partie 2)</button>
+                 <button class="butt-voir" id="voir110">Voir le cour</button>
+                 <button class="butt-lesson">Calcul intégral</button>
+                 <button class="butt-voir" id="voir111">Voir le cour</button>
+                 <button class="butt-lesson">Géométrie dans l Espaces</button>
+                 <button class="butt-voir" id="voir112">Voir le cour</button>
+                 <button class="butt-lesson">Probabilités</button>
+                 <button class="butt-voir" id="voir113">Voir le cour</button>
+                 <button class="butt-lesson">Dénombrement</button>
+                 <button class="butt-voir" id="voir114">Voir le cour</button>
+           </div>
+           <div class="PC" id="PC" >
+                     <button class="butt-lesson" id="PC1">Ondes mécaniques progressives</button>
+                     <button class="butt-voir" id="voir15">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC2">Ondes mécaniques progressives</button>
+                     <button class="butt-voir" id="voir16">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC3">Propagation des ondes lumineuses</button>
+                     <button class="butt-voir" id="voir17">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC4">Décroissance radioactive</button>
+                     <button class="butt-voir" id="voir18">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC5">Noyaux, masse et énergie</button>
+                     <button class="butt-voir" id="voir19">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC6">Dipôle RC</button>
+                     <button class="butt-voir" id="voir20">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC7">Dipôle RL</button>
+                     <button class="butt-voir" id="voir21">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC8">Oscillations libres d’un circuit RLC série</button>
+                     <button class="butt-voir" id="voir22">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC12">Transformations lentes et transformations rapides</button>
+                     <button class="butt-voir" id="voir26">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC13">Suivi temporel d’une transformation chimique – Vitesse de réaction</button>
+                     <button class="butt-voir" id="voir27">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC14">Transformations chimiques s’effectuant dans les 2 sens</button>
+                     <button class="butt-voir" id="voir28">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC15">État d’équilibre d’un système chimique</button>
+                     <button class="butt-voir" id="voir29">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC16">Transformations liées à des réactions acide-base</button>
+                     <button class="butt-voir" id="voir30">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC18">Lois de Newton</button>
+                     <button class="butt-voir" id="voir32">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC19">Chute libre verticale d’un solide</button>
+                     <button class="butt-voir" id="voir33">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC20">Mouvements plans</button>
+                     <button class="butt-voir" id="voir34">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC22">Mouvement de rotation d’un solide autour d’un axe fixe</button>
+                     <button class="butt-voir" id="voir36">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC23">Systèmes mécaniques oscillants</button>
+                     <button class="butt-voir" id="voir37">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC24">Aspects énergétiques des oscillations mécaniques</button>
+                     <button class="butt-voir" id="voir38">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC26">Évolution spontanée d’un système chimique</button>
+                     <button class="butt-voir" id="voir40">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC27">Transformations spontanées dans les piles et production d’énergie</button>
+                     <button class="butt-voir" id="voir41">Voir le cour</button>
+
+                     <button class="butt-lesson" id="PC29">Réactions d’estérification et d’hydrolyse</button>
+                     <button class="butt-voir" id="voir43">Voir le cour</button>
+           </div>
+           <div class="SVT" id="SVT" >
+                <button class="butt-lesson" id="SVT1">ATP et Muscle</button>
+                     <button class="butt-voir" id="voir89">Libération de l’énergie emmagasinée dans la matière organique</button>
+                     <button class="butt-voir" id="voir90">Rôle du Muscle strié squelettique dans la conversion de l’énergie</button>
+
+                 <button class="butt-lesson" id="SVT2">Génétique</button>
+                     <button class="butt-voir" id="voir91">Notion de l’information génétique</button>
+                     <button class="butt-voir" id="voir92">Expression de l’information génétique</button>
+                     <button class="butt-voir" id="voir93">Transmission de l’information génétique par la reproduction sexuée</button>
+                     <button class="butt-voir" id="voir94">Lois statistiques de la transmission des caractères héréditaires</button>
+                     <button class="butt-voir" id="voir47">Génétique humaine</button>
+                     <button class="butt-voir" id="voir48">Étude quantitative de la variation (la biométrie)</button>
+                     <button class="butt-voir" id="voir49">Génétique des populations</button>
+                     
+                 <button class="butt-lesson" id="SVT4">Géologie</button>
+                     <button class="butt-voir" id="voir99">Les phénomènes géologiques accompagnant la formation des chaînes de montagnes et leur relation avec la tectonique des plaques</button>
+                     <button class="butt-voir" id="voir100">Les chaînes de montagnes récentes et leur relation avec la tectonique des plaques</button>
+                     <button class="butt-voir" id="voir101">Le métamorphisme et sa relation avec la tectonique des plaques</button>
+                     <button class="butt-voir" id="voir102">La granitisation et sa relation avec le métamorphisme</button>
+           </div> 
+           <div class="Philo" id="Philo" >
+                 <button class="butt-lesson Philosophie" id="Philo1"><span class="Philosophie">مجزوءة الوضع البشري</span></button>
+                     <button class="butt-voir" id="voir50">الشخص</button>
+                     <button class="butt-voir" id="voir51">الغير</button>
+                     <button class="butt-voir" id="voir52">التاريخ</button>
+                 <button class="butt-lesson Philosophie" id="Philo2"><span class="Philosophie">مجزوءة المعرفة</span></button>
+                     <button class="butt-voir" id="voir53">النظرية والتجريب</button>
+                     <button class="butt-voir" id="voir54">الحقيقة</button>
+                     <button class="butt-voir" id="voir55">مسألة العلمية في العلوم الإنسانية</button>
+                 <button class="butt-lesson Philosophie" id="Philo3"><span class="Philosophie">مجزوءة  السياسة</span></button>
+                     <button class="butt-voir" id="voir56">الدولة</button>
+                     <button class="butt-voir" id="voir57">الحق والعدالة</button>
+                     <button class="butt-voir" id="voir58">العنف</button>
+                 <button class="butt-lesson Philosophie" id="Philo4"><span class="Philosophie">مجزوءة الأخلاق</span></button>
+                     <button class="butt-voir" id="voir59">الواجب</button>
+                     <button class="butt-voir" id="voir60">السعادة</button>
+                     <button class="butt-voir" id="voir61">الحرية</button>
+           </div>
+           <div class="Ang" id="Ang">
+                 
+                 <button class="butt-lesson" id="English1">Active Passive Verb Forms</button>
+                     <button class="butt-voir" id="voir62">Voir le cour</button>
+                 <button class="butt-lesson" id="English2">Adjective pronouns Noun Reported Speech Adverbs</button>
+                     <button class="butt-voir" id="voir63">Voir le cour</button>
+                 <button class="butt-lesson" id="English3">All you need for grammar bac</button>
+                     <button class="butt-voir" id="voir64">Voir le cour</button>
+                 <button class="butt-lesson" id="English4">English tenses</button>
+                     <button class="butt-voir" id="voir65">Voir le cour</button>
+                 <button class="butt-lesson" id="English5">Examples and Exercise of past perfect</button>
+                     <button class="butt-voir" id="voir66">Voir le cour</button>
+                 <button class="butt-lesson" id="English6">Frequently used Phrasal Verbs</button>
+                     <button class="butt-voir" id="voir67">Voir le cour</button>
+                 <button class="butt-lesson" id="English7">Linking Words</button>
+                     <button class="butt-voir" id="voir68">Voir le cour</button>
+                 <button class="butt-lesson" id="English8">Modals</button>
+                     <button class="butt-voir" id="voir69">Voir le cour</button>
+                 <button class="butt-lesson" id="English9">No change family</button>
+                     <button class="butt-voir" id="voir70">Voir le cour</button>
+                 <button class="butt-lesson" id="English10">Phrasal verbs</button>
+                     <button class="butt-voir" id="voir71">Voir le cour</button>
+                 <button class="butt-lesson" id="English11">Relative Clauses</button>
+                     <button class="butt-voir" id="voir72">Voir le cour</button>
+                 <button class="butt-lesson" id="English12">Reported Speech</button>
+                     <button class="butt-voir" id="voir73">Voir le cour</button>
+                 <button class="butt-lesson" id="English13">The 3rd Conditional</button>
+                     <button class="butt-voir" id="voir74">Voir le cour</button>
+                 <button class="butt-lesson" id="English14">Uses of capital letters and punctuation</button>
+                     <button class="butt-voir" id="voir75">Voir le cour</button>
+                 <button class="butt-lesson" id="English15">English Grammar</button>
+                     <button class="butt-voir" id="voir76">Voir le cour</button>
+                 <button class="butt-lesson" id="English16">The English Irregular Verb List</button>
+                     <button class="butt-voir" id="voir77">Voir le cour</button>
+
+           </div>
+        </div>       
+    </div>
+    <script>
+             const MATH = document.getElementById("MATH");
+             const PC = document.getElementById("PC");
+             const SVT = document.getElementById("SVT");
+             const Philo = document.getElementById("Philo");
+             const Ang = document.getElementById("Ang");
+             document.getElementById("MOD31").addEventListener ("click", () => {
+                    MATH.classList.add("active");
+                    PC.classList.remove("active");
+                    SVT.classList.remove("active");
+                    Philo.classList.remove("active");
+                    Ang.classList.remove("active");
+              })
+            document.getElementById("MOD32").addEventListener ("click", () => {
+                    MATH.classList.remove("active");
+                    PC.classList.add("active");
+                    SVT.classList.remove("active");
+                    Philo.classList.remove("active");
+                    Ang.classList.remove("active");
+              })
+            document.getElementById("MOD33").addEventListener ("click", () => {
+                    MATH.classList.remove("active");
+                    PC.classList.remove("active");
+                    SVT.classList.add("active");
+                    Philo.classList.remove("active");
+                    Ang.classList.remove("active");
+              })    
+            document.getElementById("MOD34").addEventListener ("click", () => {
+                    MATH.classList.remove("active");
+                    PC.classList.remove("active");
+                    SVT.classList.remove("active");
+                    Philo.classList.add("active");
+                    Ang.classList.remove("active");
+              })
+            document.getElementById("MOD35").addEventListener ("click", () => {
+                    MATH.classList.remove("active");
+                    PC.classList.remove("active");
+                    SVT.classList.remove("active");
+                    Philo.classList.remove("active");
+                    Ang.classList.add("active");
+              })
+              document.getElementById("Accueil").addEventListener("click",() =>{
+                window.location.href = "../Page_principal.html";
+            })
+            const DOSSIER_PDF = "pdf/"; 
+
+             document.addEventListener("click", (e) => {
+             const btn = e.target.closest(".butt-voir");
+             if (!btn) return;
+
+             window.open(`${DOSSIER_PDF}${btn.id}.pdf`, "_blank");
+            });
+            document.querySelectorAll(".butt-lesson").forEach((lesson) => {
+    
+    const voirs = [];
+    let next = lesson.nextElementSibling;
+    while (next && next.classList.contains("butt-voir")) {
+        voirs.push(next);
+        next = next.nextElementSibling;
+    }
+
+    
+    voirs.forEach((v) => (v.style.display = "none"));
+
+   
+    lesson.addEventListener("click", () => {
+        voirs.forEach((v) => {
+            v.style.display = v.style.display === "none" ? "flex" : "none";
+        });
+    });
+});  
+    </script>
+  </body>
+</html>
