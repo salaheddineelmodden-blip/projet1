@@ -1,0 +1,56 @@
+
+body { 
+    background: linear-gradient(180deg, #0a0d17 0%, #120a2e 100%);
+    background-repeat:no-repeat ;
+    background-attachment: fixed ;
+    background-position : center ;
+    background-size: cover ;
+}
+#OP1 {
+    color: #D7D1C6 ;
+    font-family: Bitcount Ink ;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+#OP2 {
+    color: #F3F1ED ;
+    font-family: Quantico ;
+    text-align: center ;
+}    
+.Banana {
+    border-radius:7%;
+    border-color: black;
+    border-style:solid ;
+    color :#D7D1C6 ;
+    width: 300px;
+    margin: auto;
+    padding: 15px;
+    background : linear-gradient(#000000,#0A0A0A,#310b44,#2b074b,#bb58e8,#d69bf1,#bb58e8,#310a4d,#340845,#0A0A0A,#000000);
+
+
+}    
+#OP3 {
+    color : #FFFFFF ;
+}    
+#OP4 { 
+    width: 100%;
+    color: #ffffff;
+    background-color: black;
+    border-radius: 15px;
+    border-color:black;
+}    
+  
+.IN { 
+    width: 84%;
+    padding : 5px 20px ;
+    border-radius: 15px;
+    background-color: #000026;
+    color: rgb(169, 169, 156);
+    text-align: left;
+}   
+#OP18 {
+    text-align: right;
+}    
+.Mod99 {
+       font-size: 17px;
+}    
