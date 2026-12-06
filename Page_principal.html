@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html>
+    <head>
+     <title>Ajitfhm</title>
+     <meta charset="UTF-8">
+    <style>
+        body {
+            background-color: #0B0D17; 
+        }
+         .logo {
+            height: 80px;
+        }   
+        .Mod1 {
+            background-color: #0B0D17;
+            display: flex;
+            justify-content: space-between;
+            border-style: none none none solid ;
+            border-color:#120133;
+        }
+        .Mod2 a {
+            color: white;
+            display: flex;
+            text-decoration: none;
+            border-color: bisque;
+        }    
+        .Mod2 {
+           display: flex;
+           gap: 70px ;
+           align-items: center;
+           font-size: 20px;
+        }  
+        .Mod2 a:hover {
+            background-color:rgb(45, 1, 67);
+            border-radius: 20px;
+            padding: 10px;
+            border-color:#332416 ;
+            color: whitesmoke;
+            transition: 700ms;
+        }    
+        .mod:active {
+            box-shadow: 7px 7px 7px #4d1981;
+        }
+        .Mod4 {
+            border-color: #a57433;
+            background-color: #F3E9DC ;
+           
+
+        }
+        .Mod5 {
+            color: whitesmoke;
+            font-size: larger;
+            text-align: center;
+        }
+        .Mod12 {
+            color: aliceblue;
+            width: 40%;
+        }
+        #ADD1 {
+            margin-right: 30px;
+            border-color:yellow;
+
+        }
+        #ADD2 {
+            margin-right: 30px;
+        }
+        .button {
+            display: block;
+            background-color: #0B0D17 ;
+            border-radius: 30px;
+            border-color:rgba(19, 0, 28, 0.378) ;
+            cursor: pointer;
+            margin-right: 30px;
+            box-shadow: 4px 4px 4px #140127;
+            margin-bottom: 10px;
+
+        } 
+        .button:hover{
+            background-color: black;
+        }
+        .button:active {
+            box-shadow: 10px 10px 10px #4d1981;
+
+        }
+        .MOD13 {
+            border: rgba(19, 0, 28, 0.378) 3px solid ;
+            background-color: #1f1f1f;
+            border-radius: 15px;
+            box-shadow: 3px 3px 3px #140127 ;
+            margin-bottom: 30px;
+            width: 150px;
+            padding: 10px;
+            text-align: center;
+            display: none;
+        }
+        .MOD14 {
+            border: rgba(19, 0, 28, 0.378) 3px solid ;
+            background-color: #1f1f1f;
+            border-radius: 15px;
+            box-shadow: 3px 3px 3px #140127 ;
+            margin-bottom: 30px;
+            width: 150px;
+            padding: 10px;
+            text-align: center;
+            display: none;
+        }
+        .MOD15 {
+            border: rgba(19, 0, 28, 0.378) 3px solid ;
+            background-color: #1f1f1f;
+            border-radius: 15px;
+            box-shadow: 3px 3px 3px #140127 ;
+            margin-bottom: 30px;
+            width: 150px;
+            padding: 10px;
+            text-align: center;
+            display: none;
+        }
+        .Petitboutton {
+            color: #ffffff;
+            background-color: rgba(19, 0, 28, 0.378) ;
+            border-radius: 15px;
+            border-color:rgba(16, 0, 24, 0.378);
+            margin-bottom: 5px;
+        }
+        .Petitboutton:hover {
+            background: black;
+        }
+        .Petitboutton:active {
+            box-shadow: 5px 5px 5px #4d1981 ;
+        }
+        
+        .User {
+            height: 70px;
+            border-radius: 100px;
+            background-color: #0B0D17;
+            border: none ;
+        }
+        .logo_User {
+            height: 50px;
+            border-radius: 50%;
+            background-color: #0B0D17;
+            border: none ;
+        }
+        .User:hover {
+            cursor: pointeur;
+        }
+        .User:active {
+            box-shadow: 5px 5px 5px #4d1981;
+        }
+        .classification {
+                background-color: #0B0D17;
+                border-radius: 10px;
+                color: white;
+                border-color: #0B0D17;
+                font-size: large;
+                cursor: pointer;
+                padding: 7px;
+                border:none
+        }
+        .classification:hover{
+            color:#400772 ;
+        }
+        .classification:active {
+            color:#b765ff;
+        }
+        .infoUser {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 300px;
+            max-width: 90vw;
+            padding: 15px;
+            box-sizing: border-box;
+            flex-direction: column;
+            gap: 10px;
+            color: #4A6FE3 ;
+            background: linear-gradient(#000000,#0A0A0A,#310b44,);
+            border: 5px solid #000000;
+        }
+        .infoUser.active{
+            display: flex ;
+            gap: 10px;
+
+}
+        .MOD17 {
+            background-color: #0B0D17;
+            color: #ffffff;
+            border-radius: 30px;
+            border-color:gray;
+        }
+        .MOD18 {
+            align-items: center;
+            width: 100px;
+            border-radius: 50%;
+            background-color: #ffffff;
+            border: none ;
+        }
+        .P1{
+            text-align: center;
+        }
+        .MOD13.active {
+            display: flex;
+            flex-direction: column;
+        }
+        .MOD14.active {
+            display: flex;
+            flex-direction: column;
+        }
+        .MOD15.active {
+            display: flex;
+            flex-direction: column;
+        } 
+        .ligne {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+        .FiliereTC {
+            display: none;
+        }
+        .Filiere1bac {
+            display: none;
+        }
+        .Filiere2bac {
+            display: none;
+        }
+        .FiliereTC.active {
+            display: flex;
+        }
+        .Filiere1bac.active {
+            display: flex;
+        }
+        .Filiere2bac.active {
+            display: flex;
+        }
+    </style>   
+       </head>
+        <body>
+         <header>
+           <nav class="Mod1">
+            <img class="logo" src="Logo_Aji Tfhm2.png" >
+            <div class="Mod2" >
+                <button class="classification" id="Accueil">Accueil</button>
+                <a href="https://drive.google.com/drive/folders/1LOqtT9xD6uPKAStBVJwopEMzV6Z2jzzm?usp=sharing" class="classification">Examen National   </a>
+                <button class="User" id="User">
+                   <img src="Logo_User.png" class="logo_User"  >
+                </button>
+            </div>
+          </nav>
+        </header>
+        <div class="Mod12">
+            <h1>A propos de notre Site</h1>
+           <p> Notre site éducatif accompagne les élèves du primaire jusqu a du lycée avec des cours clairs et adaptés à chaque niveau. Chaque leçon est suivie de QCM corrigés instantanément, pour s'entraîner, comprendre ses erreurs et progresser à son rythme.</p>
+        </div>
+       <div class="ligne"> 
+        <button class="button" id="spécification1">
+            <div class="Mod5" id="ADD1">
+             <h2>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Primaire</h2>
+             <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i>du 1<sup>er</sup> année a 6<sup>ème</sup> année </i></p>  
+           </div>
+        </button>
+         <div id="butt1" class="MOD13 MOD11">
+            <button class="Petitboutton" id="1AP"  >1AP</button>
+            <button class="Petitboutton" id="2AP" >2AP</button>
+            <button class="Petitboutton" id="3AP" >3AP</button>
+            <button class="Petitboutton" id="4AP">4AP</button>
+            <button class="Petitboutton" id="5AP">5AP</button>
+            <button class="Petitboutton" id="6AP">6AP</button>
+        </div>
+       </div>
+       <div class="ligne">
+            <button class="button" id="spécification2">
+            <div class="Mod5" id="ADD2">
+             <h2>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Collège</h2>
+             <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i>du 1AC à 3AC</i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+           </div>
+        </button>
+        <div id="butt2" class="MOD14 MOD11"  >
+            <button class="Petitboutton" id="1AC">1AC</button>
+            <button class="Petitboutton" id="2AC">2AC</button>
+            <button class="Petitboutton" id="3AC">3AC</button>
+        </div>
+       </div>
+       <div class="ligne">
+             <button class="button" id="spécification3">
+            <div class="Mod5" id="ADD3">
+             <h2>Lycée</h2>
+             <p class="P1"><i>du Tronc commun à 2<sup>ème</sup>année Bac</i></p>
+            </div>
+        </button>    
+        <div id="butt3" class="MOD15 MOD10" >
+            <button class="Petitboutton" id="FI1">TC</button>
+            <button class="Petitboutton" id="FI2">1BAC</button>
+            <button class="Petitboutton" id="FI3">2BAC</button>
+        </div> 
+        <div class="FiliereTC" id="FITC">
+            <button class="Petitboutton" id="Sc">Scientifique</button>
+            <button class="Petitboutton" id="Techno" >Technologie</button>
+        </div> 
+        <div class="Filiere1bac" id="FI1bac">
+            <button class="Petitboutton" id="SM">Science Math </button>
+            <button class="Petitboutton" id="SX">Science Expérimental</button>
+            <button class="Petitboutton"id="STE1" >Sciences et Technologies électriques</button>
+            <button class="Petitboutton" id="STM1">Sciences et Technologies mécaniques</button>
+        </div>
+        <div class="Filiere2bac" id="FI2bac">
+             <button class="Petitboutton" id="SMA">Science Math A</button>
+            <button class="Petitboutton" id="SMB">Science Math B</button>
+            <button class="Petitboutton" id="SPC">Sciences physiques</button>
+              <button class="Petitboutton" id="SSVT">Sciences de la vie et de la Terre</button>
+            <button class="Petitboutton" id="STE2">STE </button>
+            <button class="Petitboutton" id="STM2">STM</button>
+        </div>
+        </div>
+         <div class="infoUser" id="infoUser" >
+             <img src="Logo_User.png" class="MOD18" >
+             <p>Nom:   <span id="A-nom"></span></p>
+             <p>Date de naissance: <span id="A-naissance"></span></p>
+             <p>Email:   <span id="A-email"></span></p>
+             <button class="MOD17" id="MOD17">fermer</button>
+         </div> 
+         <script>
+            const butt2 = document.getElementById("butt2");
+            const butt1 = document.getElementById("butt1");
+            const butt3 = document.getElementById("butt3");
+            const FITC = document.getElementById("FITC");
+            const FI1bac = document.getElementById("FI1bac");
+            const FI2bac = document.getElementById("FI2bac");
+            const infoUser = document.getElementById("infoUser");
+             document.getElementById("A-nom").textContent = localStorage.getItem("nom_complet") ;
+             document.getElementById("A-naissance").textContent = localStorage.getItem("naissance") ;
+             document.getElementById("A-email").textContent = localStorage.getItem("email") ;
+             document.getElementById("User").addEventListener("click" , () => {
+                     infoUser.classList.add("active");
+             } )
+            document.getElementById("MOD17").addEventListener("click" , () => {
+                    infoUser.classList.remove("active");
+             } )
+            document.getElementById("spécification1").addEventListener ("click", () => {
+                    butt1.classList.add("active");
+                    butt2.classList.remove("active");
+                    butt3.classList.remove("active");
+                    FI2bac.classList.remove("active");
+                    FITC.classList.remove("active");
+                    FI1bac.classList.remove("active");
+             })
+            document.getElementById("spécification2").addEventListener ("click", () => {
+                    butt2.classList.add("active");
+                    butt1.classList.remove("active");
+                    butt3.classList.remove("active");
+                    FI2bac.classList.remove("active");
+                    FITC.classList.remove("active");
+                    FI1bac.classList.remove("active");
+             })
+            document.getElementById("spécification3").addEventListener ("click", () => {
+                    butt2.classList.remove("active");
+                    butt1.classList.remove("active");
+                    butt3.classList.add("active");
+                    FI2bac.classList.remove("active");
+                    FITC.classList.remove("active");
+                    FI1bac.classList.remove("active");
+             })
+            document.getElementById("FI1").addEventListener ("click", () => {
+                    FITC.classList.add("active");
+                    FI1bac.classList.remove("active");
+                    FI2bac.classList.remove("active");
+             })
+            document.getElementById("FI2").addEventListener ("click", () => {
+                    FI1bac.classList.add("active");
+                    FITC.classList.remove("active");
+                    FI2bac.classList.remove("active");
+             })
+            document.getElementById("FI3").addEventListener ("click", () => {
+                    FI2bac.classList.add("active");
+                    FITC.classList.remove("active");
+                    FI1bac.classList.remove("active");
+             })
+            document.getElementById("Sc").addEventListener ("click", () => {
+                window.location.href = "TC/TC_Scientifique.html";
+            })
+            document.getElementById("Techno").addEventListener ("click", () => {
+                window.location.href = "TC/TC_Technologie.html";
+            })
+             document.getElementById("SM").addEventListener ("click", () => {
+                window.location.href = "1bac/1Bac_SM.html";
+            })
+            document.getElementById("SX").addEventListener ("click", () => {
+                window.location.href = "1bac/1Bac_SX.html";
+            })
+            document.getElementById("STE1").addEventListener ("click", () => {
+                window.location.href = "1bac/1Bac_STE.html";
+            })
+            document.getElementById("STM1").addEventListener ("click", () => {
+                window.location.href = "1bac/1Bac_STM.html";
+            })
+            document.getElementById("SMA").addEventListener ("click", () => {
+                window.location.href = "2bac/2Bac_SMA.html";
+            })
+            document.getElementById("SMB").addEventListener ("click", () => {
+                window.location.href = "2bac/2Bac_SMB.html";
+            })
+            document.getElementById("SPC").addEventListener ("click", () => {
+                window.location.href = "2bac/2Bac_SPC.html";
+            })
+            document.getElementById("SSVT").addEventListener ("click", () => {
+                window.location.href = "2bac/2Bac_SSVT.html";
+            })
+            document.getElementById("STE2").addEventListener ("click", () => {
+                window.location.href = "2bac/2Bac_STE.html";
+            })
+            document.getElementById("STM2").addEventListener ("click", () => {
+                window.location.href = "2bac/2Bac_STM.html";
+            })
+            document.getElementById("4AP").addEventListener ("click", () => {
+                window.location.href = "Primaire/4AC.html";
+            })
+            document.getElementById("5AP").addEventListener ("click", () => {
+                window.location.href = "Primaire/5AC.html";
+            })
+            document.getElementById("6AP").addEventListener ("click", () => {
+                window.location.href = "Primaire/6AC.html";
+            })
+            document.getElementById("1AC").addEventListener ("click", () => {
+                window.location.href = "Collège/college.html";
+            })
+            document.getElementById("2AC").addEventListener ("click", () => {
+                window.location.href = "Collège/college.html";
+            })
+            document.getElementById("3AC").addEventListener ("click", () => {
+                window.location.href = "Collège/college.html";
+            })
+            document.getElementById("1AP").addEventListener ("click",() =>{
+                 window.location.href = "Primaire1-3/accueilPrimaire.html";
+            })
+            document.getElementById("2AP").addEventListener ("click",() =>{
+                 window.location.href = "Primaire1-3/accueilPrimaire.html";
+            })
+            document.getElementById("3AP").addEventListener ("click",() =>{
+                 window.location.href = "Primaire1-3/accueilPrimaire.html";
+            })
+            document.getElementById("Accueil").addEventListener("click",() =>{
+                window.location.href = "Page_principal.html";
+            })
+         </script>
+
+    </body>
+
+</html>

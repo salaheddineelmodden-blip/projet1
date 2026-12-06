@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html> 
+    <head>
+        <title>l inscription de Aji Tfhm </title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="CSSlogin.css">
+    </head>
+    <body>
+      <h1 id="OP1" ><strong>Bienvenue a Aji Tfhm </strong></h1>
+      <br>
+      <br>
+      <br>
+      <form class="Banana" id="signupForm">
+          <h2 id="OP2" ><i>Sign up</i></h2>
+          <br>
+          <div>
+          
+           <input class="IN" type="text" id="Full_Name" name="prénom" placeholder="Full Name"  required >
+          </div>
+          <br>
+          <div>
+            <input class="IN" type="date" id="naissance" name="naissance" required >
+          </div>
+          <br>
+          <div>
+            
+            <input class="IN" type="email" id="email" name="email" placeholder="Email" required >
+          </div>
+          <br> 
+          <div>
+           
+            <input class="IN" type ="password" id="password" name="password" placeholder="Password" required >
+          </div>
+          <br> 
+          <button id="create" type="submit"><i><span class="Mod99">Create and Sign</span></i></button>
+          <p id="OP3" >You already had an account <a href="Login.html"><strong>Log in</strong></a> </p> 
+          <footer id="OP18">&copy;Bananajo</footer>
+          <script>
+             document.getElementById("signupForm").addEventListener("submit", (e) => {
+              e.preventDefault();
+            localStorage.setItem("nom_complet", document.getElementById("Full_Name").value.trim());
+            localStorage.setItem("naissance", document.getElementById("naissance").value);
+            localStorage.setItem("email", document.getElementById("email").value.trim());
+            window.location.href = "Page_principal.html";
+            });
+          </script>
+      </form>
+    </body>
+</html>
