@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapitre 1 – Opérations sur les nombres décimaux</title>
+    <link rel="stylesheet" href="chap.css">
+</head>
+<body>
+
+<main>
+
+<section id="definition">
+    <h2>Définition</h2>
+    <p><mark>Les priorités opératoires</mark> fixent l'ordre dans lequel on effectue les calculs dans une expression sans ou avec parenthèses afin d'obtenir un résultat unique.</p>
+</section>
+
+<section id="schema">
+    <h2>Ordre de calcul</h2>
+    <p>On applique les règles suivantes dans l'ordre :</p>
+    <ol class="etapes">
+        <li>
+            <h3>Parenthèses d'abord</h3>
+            <p>On calcule d'abord ce qui est entre parenthèses (en commençant par les plus intérieures).</p>
+            <p class="ex">2 × (5 + 3) = 2 × 8 = 16</p>
+        </li>
+        <li>
+            <h3>Multiplication et division</h3>
+            <p>Sans parenthèses, elles sont prioritaires sur l'addition et la soustraction.</p>
+            <p class="ex">4 + 3 × 5 = 4 + 15 = 19</p>
+        </li>
+        <li>
+            <h3>De gauche à droite</h3>
+            <p>Pour une suite d'additions et de soustractions (ou de multiplications et divisions), on calcule de la gauche vers la droite.</p>
+            <p class="ex">18 - 7 + 4 = 11 + 4 = 15</p>
+        </li>
+        <li>
+            <h3>Distributivité simple</h3>
+            <p>Développer ou factoriser un produit par rapport à une somme ou une différence.</p>
+            <p class="ex">k × (a + b) = k × a + k × b</p>
+        </li>
+        <li>
+            <h3>Vérification</h3>
+            <p>On contrôle l'ordre de grandeur du résultat par estimation rapide.</p>
+            <p class="ex">9,8 × 4,9 ≈ 10 × 5 = 50</p>
+        </li>
+    </ol>
+</section>
+
+<section id="elements">
+    <h2>Vocabulaire des opérations</h2>
+    <dl>
+        <dt>Somme et différence</dt>
+        <dd>Résultat d'une addition (+) ou d'une soustraction (-); les nombres calculés sont des <b>termes</b>.</dd>
+        <dt>Produit</dt>
+        <dd>Résultat d'une multiplication (×); les nombres multipliés sont des <b>facteurs</b>.</dd>
+        <dt>Quotient</dt>
+        <dd>Résultat d'une division (÷ ou fraction); on distingue le <b>dividende</b> et le <b>diviseur</b>.</dd>
+    </dl>
+</section>
+
+<section id="temps">
+    <h2>Règles et formules clés</h2>
+    <table>
+        <thead>
+            <tr><th>Règle</th><th>Formule / Principe</th><th>Exemple</th></tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Sans parenthèses (+ / - / × / ÷)</td>
+                <td>× et ÷ avant + et -</td>
+                <td>20 - 6 ÷ 2 = 20 - 3 = 17</td>
+            </tr>
+            <tr>
+                <td>Distributivité (développement)</td>
+                <td>k × (a + b) = k×a + k×b</td>
+                <td>3 × (x + 2) = 3x + 6</td>
+            </tr>
+            <tr>
+                <td>Distributivité (factorisation)</td>
+                <td>k×a - k×b = k × (a - b)</td>
+                <td>7×4 - 7×1 = 7 × (4 - 1) = 21</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="connecteurs">
+    <h2>Mots-clés d'énoncé</h2>
+    <p>Ils indiquent l'opération à choisir dans un problème :</p>
+    <ul class="mots">
+        <li>somme (addition)</li>
+        <li>différence (soustraction)</li>
+        <li>produit (multiplication)</li>
+        <li>quotient (division)</li>
+        <li>double (× 2)</li>
+        <li>triple (× 3)</li>
+        <li>moitié (÷ 2)</li>
+        <li>tiers (÷ 3)</li>
+    </ul>
+</section>
+
+<section id="exemple">
+    <h2>Exemple : calcul détaillé</h2>
+    <blockquote>
+        <p><b>Expression.</b> A = 45 - [3 × (2 + 4) + 2].</p>
+        <p><b>Parenthèses intérieures.</b> A = 45 - [3 × 6 + 2].</p>
+        <p><b>Multiplication dans les crochets.</b> A = 45 - [18 + 2].</p>
+        <p><b>Fin des crochets.</b> A = 45 - 20.</p>
+        <p><b>Résultat final.</b> A = 25.</p>
+    </blockquote>
+</section>
+
+</main>
+
+<footer>
+    <p>Chapitre 1 – Opérations sur les nombres entiers et décimaux positifs</p>
+</footer>
+
+</body>
+</html>

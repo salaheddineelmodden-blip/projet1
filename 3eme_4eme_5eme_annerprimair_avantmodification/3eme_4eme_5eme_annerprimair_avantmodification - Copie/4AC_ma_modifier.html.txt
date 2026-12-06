@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        #article00{
+            border: solid black 1px;
+            width: 100%;
+            height: 70px;
+            position: relative;
+            display: flex;
+            color: white;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(0, 0, 0);
+             gap: 30px;
+            background-position: center;
+        }
+
+        #article0{
+            border: solid black 1px;
+            width: 100%;
+            height: 300px;
+            background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmtBKmJFlHVdGKEomxLsl12KkucBbp7PXE6so1JKSuXA&s=10") ;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+        }
+        #h11{
+             color:grey ;
+        }
+        body{
+            background-color: black;
+        }
+        #article1 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+        #article2 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+        .content-layout {
+            display: flex;
+            align-items: flex-start;
+            width: 100%;
+        }
+        #td1 {
+            width: 70%;
+        }
+        #td2{
+            width: 30%;
+            vertical-align: top;
+        }
+        #h22{
+            color: orange;
+            margin-left: 20px;
+        }
+        #ul1{
+            color: white;
+            margin-left: 130px;
+        }
+        #ul1  li {
+            line-height: 40px;
+        }
+        a{
+            color: aliceblue;
+            text-decoration: none;
+        }
+        a:hover{
+            color: aqua;
+        }
+        h2{
+            margin-left: 100px;
+            color: green;
+        }
+        #h33{
+            color: red;
+            margin-left: 20px;
+        }
+        .matiere {
+            background-color: rgb(11, 68, 117);
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 15px;
+            color: white;
+        }
+
+    </style>
+</head>
+<body>
+    <main>
+        <nav id="article00">
+            <a href="index0002.html" id="a1">Accueil</a>|
+            <a href="index0011.html" id="a1">4eme année</a>|
+            <a href="index0100.html" id="a1">5eme année</a>|
+            <a href="" id="a1">6eme année</a>
+        </nav>
+
+        <article id="article0">
+            <h1 id="h11">bienvenue cher eleves</h1>
+        </article>
+        <div class="content-layout">
+            <aside id="td1">
+                <article id="article1">
+                    <h1 id="h22">. 4eme anner primer</h1>       
+                    <h2 id="math">
+                        Mathematique
+                    </h2>
+                    <ul id="ul1" type="disque">
+                    
+                        <li>
+                            <details>
+                                <summary>الأعداد من 0 إلى 999 9</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D9%85%D9%86-0-%D8%A5%D9%84%D9%89-999-9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>انشاءات هندسية</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%86%D8%B4%D8%A7%D8%A3%D8%AA-%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الأعداد من 0 إلى 999 99</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D9%85%D9%86-0-%D8%A5%D9%84%D9%89-999-99-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>معلمة الخانة والعقدة</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D9%85%D8%B9%D9%84%D9%85%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D9%86%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D9%82%D8%AF%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>جمع الأعداد الصحيحة الطبيعية</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD%D8%A9-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الزمان – اليومية</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%86-%E2%80%93-%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>طرح الأعداد الصحيحة الطبيعية</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%B7%D8%B1%D8%AD-%D8%A7%D9%84%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD%D8%A9-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>التعامد والتوازي</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D8%AF-%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B2%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الزمان – الساعة</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%86-%E2%80%93-%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الأعداد من 0 إلى 999 999</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D9%85%D9%86-0-%D8%A5%D9%84%D9%89-999-999-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>ضرب الأعداد الصحيحة الطبيعية</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD%D8%A9-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-2.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>القسمة</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D9%82%D8%B3%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الموشور والهرم</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%88%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D8%B1%D9%85-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>المضلعات</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D9%85%D8%B6%D9%84%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>المضلعات الرباعية</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D9%85%D8%B6%D9%84%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الكسور العشرية</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D9%83%D8%B3%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>قياس الكتل</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D9%82%D9%8A%D8%A7%D8%B3-%D8%A7%D9%84%D9%83%D8%AA%D9%84-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الأعداد العشرية</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>المثلثات</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D9%85%D8%AB%D9%84%D8%AB%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>التماثل المحوري</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D8%AA%D9%85%D8%A7%D8%AB%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D9%88%D8%B1%D9%8A-%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>جمع الأعداد العشرية</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D8%A9-%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>ترصيف السطوح وإزاحة الأشكال</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%AA%D8%B1%D8%B5%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%B7%D9%88%D8%AD-%D9%88%D8%A5%D8%B2%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%A3%D8%B4%D9%83%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>طرح الأعداد العشرية</summary>
+                                <iframe></iframe>
+                                <br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%B7%D8%B1%D8%AD-%D8%A7%D9%84%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+                    
+                        <li>
+                            <details>
+                                <summary>قياس المساحات</summary>
+                                <iframe></iframe>
+                                <br>
+                                
+                                    <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D9%82%D9%8A%D8%A7%D8%B3-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                                
+                            </details>
+                        </li>
+                    
+                        <li>
+                            <details>
+                                <summary>ضرب عدد صحيح في عدد عشري</summary>
+                                <iframe></iframe>
+                                <br>
+                                
+                                    <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%B6%D8%B1%D8%A8-%D8%B9%D8%AF%D8%AF-%D8%B5%D8%AD%D9%8A%D8%AD-%D9%81%D9%8A-%D8%B9%D8%AF%D8%AF-%D8%B9%D8%B4%D8%B1%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                                
+                            </details>
+                        </li>
+                    
+                        <li>
+                            <details>
+                                <summary>التناسبية</summary>
+                                <iframe></iframe>
+                                <br>
+                                
+                                    <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D8%B3%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                                
+                            </details>
+                        </li>
+                    
+                        <li>
+                            <details>
+                                <summary>قياس السعات</summary>
+                                <iframe></iframe>
+                                <br>
+                                
+                                    <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D9%82%D9%8A%D8%A7%D8%B3-%D8%A7%D9%84%D8%B3%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                                
+                            </details>
+                        </li>
+                    
+                        <li>
+                            <details>
+                                <summary>تكبير وتصغير الأشكال</summary>
+                                <iframe></iframe>
+                                <br>
+                                
+                                    <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%AA%D9%83%D8%A8%D9%8A%D8%B1-%D9%88%D8%AA%D8%B5%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%A3%D8%B4%D9%83%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                                
+                            </details>
+                        </li>
+                    
+                        <li>
+                            <details>
+                                <summary>قراءة التصاميم</summary>
+                                <iframe></iframe>
+                                <br>
+                               
+                                    <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B5%D8%A7%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                                
+                            </details>
+                        </li>
+                    
+                    </ul>
+                 </article>
+            </aside>
+            <aside id="td2">
+                <article id="article2">
+                    <h1 id="h33">Matier :</h1>
+                </article>
+                    <article class="matiere"><a href="#math">- Mathematique</a></article>
+                    <article class="matiere"><a href="index0012.html">- Education islamique</a></article>
+                    <article class="matiere"><a href="index0013.html">- Francais</a></article>
+                    <article class="matiere"><a href="index0014.html">- Arab</a></article>
+                    <article class="matiere"><a href="index0015.html">- Histoire et geographie</a></article>
+                    <article class="matiere"><a href="index0016.html">- Activiter scientifique</a></article>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>

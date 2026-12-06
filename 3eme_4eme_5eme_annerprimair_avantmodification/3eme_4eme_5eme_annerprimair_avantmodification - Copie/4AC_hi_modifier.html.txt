@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #article00 {
+            border: solid black 1px;
+            width: 100%;
+            height: 70px;
+            position: relative;
+            display: flex;
+            color: white;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(0, 0, 0);
+            gap: 30px;
+            background-position: center;
+        }
+
+        #article0 {
+            border: solid black 1px;
+            width: 100%;
+            height: 300px;
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmtBKmJFlHVdGKEomxLsl12KkucBbp7PXE6so1JKSuXA&s=10");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+        }
+
+        #h11 {
+            color: grey;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        #article1 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+
+        #article2 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+
+        .container {
+            display: flex;
+            width: 100%;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .side {
+            width: 70%;
+            min-width: 0;
+        }
+
+        aside {
+            width: 30%;
+            min-width: 0;
+        }
+
+        #h22 {
+            color: orange;
+            margin-left: 20px;
+        }
+
+        #ul1 {
+            color: white;
+            margin-left: 180px;
+        }
+
+        #ul1 li {
+            line-height: 40px;
+        }
+
+        a {
+            color: aliceblue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: aqua;
+        }
+
+        h2 {
+            margin-left: 100px;
+            color: green;
+        }
+
+        #h33 {
+            color: red;
+            margin-left: 20px;
+        }
+
+        .matiere {
+            background-color: rgb(11, 68, 117);
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 15px;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            margin-left: 140px;
+            color: red;
+        }
+
+    </style>
+</head>
+
+<body>
+    <main>
+
+        <nav id="article00">
+            <a href="index0002.html" id="a1">Accueil</a>|
+            <a href="index0011.html" id="a1">4eme année</a>|
+            <a href="index0100.html" id="a1">5eme année</a>|
+            <a href="" id="a1">6eme année</a>
+        </nav>
+
+        <article id="article0">
+            <h1 id="h11">bienvenue cher eleves</h1>
+        </article>
+
+        <div class="container">
+
+            <div class="side">
+
+                <article id="article1">
+
+                    <h1 id="h22">. 4eme anner primer</h1>
+
+                    <h2 id="histoir">
+                        Histoir et geogaphie :
+                    </h2>
+
+                    <h3>
+                        : دروس التاريخ -
+                    </h3>
+
+                    <ul id="ul1" type="disque">
+
+                        <li>
+                            <details>
+                                <summary>تاريخ مدرستي</summary>
+                                <a href="https://www.youtube.com/results?search_query=تاريخ+مدرستي+الرابع+ابتدائي" target="_blank">مشاهدة درس تاريخ مدرستي على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D9%85%D8%AF%D8%B1%D8%B3%D8%AA%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>كیف نحسب الزمن</summary>
+                                <a href="https://www.youtube.com/results?search_query=كيف+نحسب+الزمن+الرابع+ابتدائي" target="_blank">مشاهدة درس كيف نحسب الزمن على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D9%83%DB%8C%D9%81-%D9%86%D8%AD%D8%B3%D8%A8-%D8%A7%D9%84%D8%B2%D9%85%D9%86-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>السوق بین الأمس والیوم</summary>
+                                <a href="https://www.youtube.com/results?search_query=السوق+بين+الأمس+واليوم+الرابع+ابتدائي" target="_blank">مشاهدة درس السوق بين الأمس واليوم على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D8%B3-%D9%88%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>ألاحظ معالم الحي الذي أسكنه</summary>
+                                <a href="https://www.youtube.com/results?search_query=ألاحظ+معالم+الحي+الذي+أسكنه+الرابع+ابتدائي" target="_blank">مشاهدة درس ألاحظ معالم الحي الذي أسكنه على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A3%D9%84%D8%A7%D8%AD%D8%B8-%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%AD%D9%8A-%D8%A7%D9%84%D8%B0%D9%8A-%D8%A3%D8%B3%D9%83%D9%86%D9%87-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أبحث عن معالم قریتي</summary>
+                                <a href="https://www.youtube.com/results?search_query=أبحث+عن+معالم+قريتي+الرابع+ابتدائي" target="_blank">مشاهدة درس أبحث عن معالم قريتي على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A3%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D9%82%D8%B1%DB%8C%D8%AA%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>كیف نسمي ما قمنا بھ خلال ھذه السنة ؟ خطوات المؤرخ</summary>
+                                <a href="https://www.youtube.com/results?search_query=كيف+نسمي+ما+قمنا+به+خلال+هذه+السنة+خطوات+المؤرخ+الرابع+ابتدائي" target="_blank">مشاهدة درس خطوات المؤرخ على YouTube</a><br>
+                                <a href="https://moutamadris.ma/%d9%83%d9%8a%d9%81-%d9%86%d8%b3%d9%85%d9%8a-%d9%85%d8%a7-%d9%82%d9%85%d9%86%d8%a7-%d8%a8%d9%87-%d8%ae%d9%84%d8%a7%d9%84-%d9%87%d8%b0%d9%87-%d8%a7%d9%84%d8%b3%d9%86%d8%a9-%d8%9f-%d8%ae%d8%b7%d9%88/" target="_blank">فتح صفحة الدرس</a>
+                            </details>
+                        </li>
+
+                    </ul>
+
+                    <h3>
+                        : دروس الجغرافيا -
+                    </h3>
+
+                    <ul id="ul1" type="disque">
+
+                        <li>
+                            <details>
+                                <summary>التعریف الأولي بالجغرافیا وبفائدتها الیومیة</summary>
+                                <a href="https://www.youtube.com/results?search_query=التعريف+الأولي+بالجغرافيا+وبفائدتها+اليومية+الرابع+ابتدائي" target="_blank">مشاهدة درس التعريف الأولي بالجغرافيا على YouTube</a><br>
+                                <a href="https://moutamadris.ma/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d9%88%d9%84%d9%8a-%d8%a8%d8%a7%d9%84%d8%ac%d8%ba%d8%b1%d8%a7%d9%81%d9%8a%d8%a7-%d9%88%d8%a8%d9%81%d8%a7%d8%a6%d8%af%d8%aa%d9%87%d8%a7/" target="_blank">فتح صفحة الدرس</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الجغرافي الصغیر – كیف یشتغل الجغرافي؟</summary>
+                                <a href="https://www.youtube.com/results?search_query=الجغرافي+الصغير+كيف+يشتغل+الجغرافي+الرابع+ابتدائي" target="_blank">مشاهدة درس الجغرافي الصغير على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D8%BA%DB%8C%D8%B1-%D8%A1-%D9%83%D9%8A%D9%81-%D9%8A%D8%B4%D8%AA%D8%BA%D9%84-%D8%A7%D9%84%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%9F-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>في الطریق إلى المدرسة – أكتشف محیطي وأرسمه وأضع مفتاحا لرسمي</summary>
+                                <a href="https://www.youtube.com/results?search_query=في+الطريق+إلى+المدرسة+أكتشف+محيطي+وأرسمه+الرابع+ابتدائي" target="_blank">مشاهدة درس في الطريق إلى المدرسة على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D9%81%D9%8A-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A1-%D8%A3%D9%83%D8%AA%D8%B4%D9%81-%D9%85%D8%AD%D9%8A%D8%B7%D9%8A-%D9%88%D8%A3%D8%B1%D8%B3%D9%85%D9%87-%D9%88%D8%A3%D8%B6%D8%B9-%D9%85%D9%81%D8%AA%D8%A7%D8%AD%D8%A7-%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أحسب مقیاسا انطلاقا من الفصل الدراسي</summary>
+                                <a href="https://www.youtube.com/results?search_query=أحسب+مقياسا+انطلاقا+من+الفصل+الدراسي+الرابع+ابتدائي" target="_blank">مشاهدة درس أحسب مقياسا على YouTube</a><br>
+                                <a href="https://moutamadris.ma/%d8%a3%d8%ad%d8%b3%d8%a8-%d9%85%d9%82%d9%8a%d8%a7%d8%b3%d8%a7-%d8%a7%d9%86%d8%b7%d9%84%d8%a7%d9%82%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d9%81%d8%b5%d9%84-%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d8%b3%d9%8a-%d8%a7/" target="_blank">فتح صفحة الدرس</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أتعلم حساب كثافة انطلاقا من الفصل الدراسي</summary>
+                                <a href="https://www.youtube.com/results?search_query=أتعلم+حساب+كثافة+انطلاقا+من+الفصل+الدراسي+الرابع+ابتدائي" target="_blank">مشاهدة درس حساب الكثافة على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A3%D8%AA%D8%B9%D9%84%D9%85-%D8%AD%D8%B3%D8%A7%D8%A8-%D9%83%D8%AB%D8%A7%D9%81%D8%A9-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أتعرف مكونات محیط مدرستي</summary>
+                                <a href="https://www.youtube.com/results?search_query=أتعرف+مكونات+محيط+مدرستي+الرابع+ابتدائي" target="_blank">مشاهدة درس مكونات محيط مدرستي على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A3%D8%AA%D8%B9%D8%B1%D9%81-%D9%85%D9%83%D9%88%D9%86%D8%A7%D8%AA-%D9%85%D8%AD%D9%8A%D8%B7-%D9%85%D8%AF%D8%B1%D8%B3%D8%AA%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أتعرف المرافق الكبرى لمدرستي</summary>
+                                <a href="https://www.youtube.com/results?search_query=أتعرف+المرافق+الكبرى+لمدرستي+الرابع+ابتدائي" target="_blank">مشاهدة درس المرافق الكبرى لمدرستي على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A3%D8%AA%D8%B9%D8%B1%D9%81-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%81%D9%82-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%AA%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أمثل مرافق مدرستي في شكل رسم باستعمال رموز لها</summary>
+                                <a href="https://www.youtube.com/results?search_query=أمثل+مرافق+مدرستي+في+شكل+رسم+باستعمال+رموز+الرابع+ابتدائي" target="_blank">مشاهدة درس أمثل مرافق مدرستي على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A3%D9%85%D8%AB%D9%84-%D9%85%D8%B1%D8%A7%D9%81%D9%82-%D9%85%D8%AF%D8%B1%D8%B3%D8%AA%D9%8A-%D9%81%D9%8A-%D8%B4%D9%83%D9%84-%D8%B1%D8%B3%D9%85-%D8%A8%D8%A7%D8%B3%D8%AA%D8%B9%D9%85%D8%A7%D9%84-%D8%B1%D9%85%D9%88%D8%B2-%D9%84%D9%87%D8%A7-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أرصد ألوان السماء وأتابع نشرة جویة</summary>
+                                <a href="https://www.youtube.com/results?search_query=أرصد+ألوان+السماء+وأتابع+نشرة+جوية+الرابع+ابتدائي" target="_blank">مشاهدة درس ألوان السماء والنشرة الجوية على YouTube</a><br>
+                                <a href="https://moutamadris.ma/%d8%a3%d8%b1%d8%b5%d8%af-%d8%a3%d9%84%d9%88%d8%a7%d9%86-%d8%a7%d9%84%d8%b3%d9%85%d8%a7%d8%a1-%d9%88%d8%a3%d8%aa%d8%a7%d8%a8%d8%b9-%d9%86%d8%b4%d8%b1%d8%a9-%d8%ac%d9%88%d9%8a%d8%a9-%d8%a7%d9%84%d9%85/" target="_blank">فتح صفحة الدرس</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أبحث في خریطة عن موقع مدینتي – قریتي</summary>
+                                <a href="https://www.youtube.com/results?search_query=أبحث+في+خريطة+عن+موقع+مدينتي+قريتي+الرابع+ابتدائي" target="_blank">مشاهدة درس موقع مدينتي وقريتي على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A3%D8%A8%D8%AD%D8%AB-%D9%81%D9%8A-%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%B9%D9%86-%D9%85%D9%88%D9%82%D8%B9-%D9%85%D8%AF%D9%8A%D9%86%D8%AA%D9%8A-%D8%A1-%D9%82%D8%B1%D9%8A%D8%AA%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                    </ul>
+
+                    <h3>
+                        : دروس التربیة على المواطنة -
+                    </h3>
+
+                    <ul id="ul1" type="disque">
+
+                        <li>
+                            <details>
+                                <summary>أعي مخاطر التدخین على الصحة</summary>
+                                <a href="https://www.youtube.com/results?search_query=أعي+مخاطر+التدخين+على+الصحة+الرابع+ابتدائي" target="_blank">مشاهدة درس مخاطر التدخين على الصحة على YouTube</a><br>
+                                <a href="https://moutamadris.ma/%d8%a3%d8%b9%d9%8a-%d9%85%d8%ae%d8%a7%d8%b7%d8%b1-%d8%a7%d9%84%d8%aa%d8%af%d8%ae%d9%8a%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b5%d8%ad%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%88%d9%89-%d8%a7%d9%84/" target="_blank">فتح صفحة الدرس</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أقدر الآخر كما ھو</summary>
+                                <a href="https://www.youtube.com/results?search_query=أقدر+الآخر+كما+هو+الرابع+ابتدائي" target="_blank">مشاهدة درس أقدر الآخر كما هو على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A3%D9%82%D8%AF%D8%B1-%D8%A7%D9%84%D8%A2%D8%AE%D8%B1-%D9%83%D9%85%D8%A7-%DA%BE%D9%88-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أحافظ على سلامتي على الطریق</summary>
+                                <a href="https://www.youtube.com/results?search_query=أحافظ+على+سلامتي+على+الطريق+الرابع+ابتدائي" target="_blank">مشاهدة درس أحافظ على سلامتي على الطريق على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A3%D8%AD%D8%A7%D9%81%D8%B8-%D8%B9%D9%84%D9%89-%D8%B3%D9%84%D8%A7%D9%85%D8%AA%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أعي ذاتي كإنسان</summary>
+                                <a href="https://www.youtube.com/results?search_query=أعي+ذاتي+كإنسان+الرابع+ابتدائي" target="_blank">مشاهدة درس أعي ذاتي كإنسان على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A3%D8%B9%D9%8A-%D8%B0%D8%A7%D8%AA%D9%8A-%D9%83%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أحافظ على ذاتي</summary>
+                                <a href="https://www.youtube.com/results?search_query=أحافظ+على+ذاتي+الرابع+ابتدائي" target="_blank">مشاهدة درس أحافظ على ذاتي على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A3%D8%AD%D8%A7%D9%81%D8%B8-%D8%B9%D9%84%D9%89-%D8%B0%D8%A7%D8%AA%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>القاعدة والقانون</summary>
+                                <a href="https://www.youtube.com/results?search_query=القاعدة+والقانون+الرابع+ابتدائي" target="_blank">مشاهدة درس القاعدة والقانون على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D9%88%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>كیف أصغي بشكل نشیط وأتواصل</summary>
+                                <a href="https://www.youtube.com/results?search_query=كيف+أصغي+بشكل+نشيط+وأتواصل+الرابع+ابتدائي" target="_blank">مشاهدة درس كيف أصغي بشكل نشيط وأتواصل على YouTube</a><br>
+                                <a href="https://moutamadris.ma/%d9%83%d9%8a%d9%81-%d8%a3%d8%b5%d8%ba%d9%8a-%d8%a8%d8%b4%d9%83%d9%84-%d9%86%d8%b4%d9%8a%d8%b7-%d9%88%d8%a3%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%88%d9%89-%d8%a7%d9%84%d8%b1/" target="_blank">فتح صفحة الدرس</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الرغبات والحاجیات والحقوق</summary>
+                                <a href="https://www.youtube.com/results?search_query=الرغبات+والحاجيات+والحقوق+الرابع+ابتدائي" target="_blank">مشاهدة درس الرغبات والحاجيات والحقوق على YouTube</a><br>
+                                <a href="https://moutamadris.ma/%d8%a7%d9%84%d8%b1%d8%ba%d8%a8%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%ad%d8%a7%d8%ac%d9%8a%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%ad%d9%82%d9%88%d9%82-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%88%d9%89-%d8%a7%d9%84/" target="_blank">فتح صفحة الدرس</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>أھمیة العمل الجماعي – كیف أشتغل في مجموعات</summary>
+                                <a href="https://www.youtube.com/results?search_query=أهمية+العمل+الجماعي+كيف+أشتغل+في+مجموعات+الرابع+ابتدائي" target="_blank">مشاهدة درس أهمية العمل الجماعي على YouTube</a><br>
+                                <a href="https://moutamadris.ma/wp-content/uploads/2022/07/%D8%AF%D8%B1%D8%B3-%D8%A3%DA%BE%D9%85%DB%8C%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D9%8A-%D8%A1-%D9%83%D9%8A%D9%81-%D8%A3%D8%B4%D8%AA%D8%BA%D9%84-%D9%81%D9%8A-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-1.pdf" target="_blank">تحميل PDF</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>كیف أبحث وأنظم المعطیات</summary>
+                                <a href="https://www.youtube.com/results?search_query=كيف+أبحث+وأنظم+المعطيات+الرابع+ابتدائي" target="_blank">مشاهدة درس كيف أبحث وأنظم المعطيات على YouTube</a><br>
+                                <a href="https://moutamadris.ma/%d9%83%d9%8a%d9%81-%d8%a3%d8%a8%d8%ad%d8%ab-%d9%88%d8%a3%d9%86%d8%b8%d9%85-%d8%a7%d9%84%d9%85%d8%b9%d8%b7%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%85/" target="_blank">فتح صفحة الدرس</a>
+                            </details>
+                        </li>
+
+                    </ul>
+
+                </article>
+
+            </div>
+
+            <aside>
+
+                <article id="article2">
+                    <h1 id="h33">Matier :</h1>
+                </article>
+
+                <article class="matiere">
+                    <a href="index0011.html">- Mathematique</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index0012.html">- Education islamique</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index0013.html">- Francais</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index0014.html">- Arab</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="#histoir">- Histoire et geographie</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index0016.html">- Activiter scientifique</a>
+                </article>
+
+            </aside>
+
+        </div>
+
+    </main>
+</body>
+</html>

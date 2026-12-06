@@ -1,0 +1,45 @@
+body{
+    background: linear-gradient(rgb(9, 9, 9),rgb(46, 0, 252),black);
+    color: aliceblue;
+    background-repeat: no-repeat;
+    background-size:  100%;
+    margin: 0px;
+    background-attachment: fixed;
+    width: auto;
+    font-family: 'Courier', monospace;
+
+}
+table{
+    width: 100%;
+    text-align: center;
+    font-family: inherit
+}
+table td {
+    border: 2px solid black;
+}
+table th {
+    background-color: blueviolet;
+}
+footer{
+    background-color: brown;
+    color:white;
+    width: 100%;
+    text-align: center;
+
+}
+h2{
+    text-align: center;
+    padding-bottom: 9px;
+    color: aqua;
+}
+iframe{
+    width: 550px;
+   margin: 0px 50%;
+
+}
+details{
+    color: orange;
+}
+a{
+    color: bisque;
+}

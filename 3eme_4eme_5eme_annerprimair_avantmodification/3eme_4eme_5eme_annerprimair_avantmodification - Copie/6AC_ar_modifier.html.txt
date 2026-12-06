@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        #article00{
+            border: solid black 1px;
+            width: 100%;
+            height: 70px;
+            position: relative;
+            display: flex;
+            color: white;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(0, 0, 0);
+            gap: 30px;
+            background-position: center;
+        }
+
+        #article0{
+            border: solid black 1px;
+            width: 100%;
+            height: 300px;
+            background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmtBKmJFlHVdGKEomxLsl12KkucBbp7PXE6so1JKSuXA&s=10");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+        }
+
+        #h11{
+            color:grey;
+        }
+
+        body{
+            background-color: black;
+        }
+
+        #article1 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+
+        #article2 {
+            border: solid rgb(0, 0, 0) 1px;
+            border-radius: 10px;
+            background-color: rgb(11, 68, 117);
+            height: auto;
+        }
+
+        .container {
+            display: flex;
+            width: 100%;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .side {
+            width: 70%;
+            min-width: 0;
+        }
+
+        aside {
+            width: 30%;
+            min-width: 0;
+        }
+
+        #h22{
+            color: orange;
+            margin-left: 20px;
+        }
+
+        #ul1{
+            color: white;
+            margin-left: 180px;
+        }
+
+        #ul1 li {
+            line-height: 40px;
+        }
+
+        a{
+            color: aliceblue;
+            text-decoration: none;
+        }
+
+        a:hover{
+            color: aqua;
+        }
+
+        h2{
+            margin-left: 100px;
+            color: green;
+        }
+
+        #h33{
+            color: red;
+            margin-left: 20px;
+        }
+
+        .matiere {
+            background-color: rgb(11, 68, 117);
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 15px;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        h3{
+            margin-left: 140px;
+            color: red;
+        }
+
+    </style>
+</head>
+
+<body>
+    <main>
+
+        <nav id="article00">
+            <a href="index0002.html" id="a1">Accueil</a>|
+            <a href="index0011.html" id="a1">4eme année</a>|
+            <a href="index0100.html" id="a1">5eme année</a>|
+            <a href="" id="a1">6eme année</a>
+        </nav>
+
+        <article id="article0">
+            <h1 id="h11">bienvenue cher eleves</h1>
+        </article>
+
+        <div class="container">
+
+            <div class="side">
+
+                <article id="article1">
+
+                    <h1 id="h22">. 6eme anner primer</h1>
+
+                    <h2 id="arab2">
+                        Arab :
+                    </h2>
+
+                    <h3>
+                        - الإملاء :
+                    </h3>
+
+                    <ul id="ul1" type="disque">
+
+                        <li>
+                            <details>
+                                <summary>الهمزة المتوسطة – الهمزة المتطرفة</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/alhmza-almtosta-alhmza-almttrfa.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>حذف الألف والواو – الألف اللينة مقصورة وممدودة</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/hthf-alalf-oaloao-alalf-allina-mqsora-ommdoda.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>همزتا الوصل والقطع وألف ابن</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/hmzta-alosl-oalqta-oalf-ibn.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>التاء المربوطة والتاء المبسوطة</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/altaa-almrbota-oaltaa-almbsota.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>التنوين في المقصور والمنقوص والممدود</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/altnoin-fi-almqsor-oalmnqos-oalmmdod.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                    </ul>
+
+                    <h3>
+                        - الصرف والتحويل :
+                    </h3>
+
+                    <ul id="ul1" type="disque">
+
+                        <li>
+                            <details>
+                                <summary>اسما الزمان والمكان – المصدر</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/asmaa-alzman-oalmkan-almsdr.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>اسم التفضيل – العدد والمعدود</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/asm-altfdhil-aladd-oalmadod.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>اسم الآلة – اسم الفاعل واسم المفعول</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/asm-alaala-asm-alfaal-oasm-almfaol.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>النسب</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/alnsb.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الفعل المزيد</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/alfal-almzid.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>المقصور والمنقوص والممدود</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/almqsor-oalmnqos-oalmmdod.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الفعل المجرد</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/alfal-almjrd.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الفعل المعتل الأجوف والناقص</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/alfal-almatl-alajof-oalnaqs.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الفعل الصحيح</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/alfal-alshih.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                    </ul>
+
+                    <h3>
+                        - التراكيب :
+                    </h3>
+
+                    <ul id="ul1" type="disque">
+
+                        <li>
+                            <details>
+                                <summary>المستثنى بغير وسوى</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/almstthni-bghir-osoa.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>المستثنى بإلا</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/almstthna-bila.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>تمييز العدد</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/tmiiz-aladd.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>التمييز الملفوظ والتمييز الملحوظ</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/altmiiz-almlfoth-oaltmiiz-almlhoth.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>المنادى</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/almnada.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الحال والجملة الحالية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/alhal-oaljmla-alhalia.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>المفعول معه</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/almfaol-mah-2.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>التوكيد</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/altokid-2.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>البدل</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/albdl-2.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>النعت الحقيقي والنعت السببي</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-317/alnat-alhqiqi-oalnat-alsbbi.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>المفعول المطلق والمفعول لأجله</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-323/almfaol-almtlq-almfaol-lajlh.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>النواسخ الفعلية والحرفية</summary>
+                                <a href="https://www.alloschool.com/assets/documents/course-323/alnoaskh-alfalia-oalhrfia-almfaol-almtlq.pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>المبني للمجهول والمبني للمعلوم</summary>
+                                <a href="https://www.alloschool.com/element/134386/pdf" target="_blank">فتح الدرس مباشرة</a>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>الفعل اللازم والفعل المتعدي</summary>
+                                <a href="https://www.youtube.com/embed/E2Y8rLnUOLM" target="_blank">فتح الدرس مباشرة</a>
+                                <iframe src="https://www.youtube.com/embed/E2Y8rLnUOLM"></iframe>
+                            </details>
+                        </li>
+
+                    </ul>
+
+                </article>
+
+            </div>
+
+            <aside>
+
+                <article id="article2">
+                    <h1 id="h33">Matier :</h1>
+                </article>
+
+                <article class="matiere">
+                    <a href="index1000.html">- Mathematique</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index1200.html">- Education islamique</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index1100.html">- Francais</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="#arab2">- Arab</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index1400.html">- Histoire et geographie</a>
+                </article>
+
+                <article class="matiere">
+                    <a href="index1500.html">- Activiter scientifique</a>
+                </article>
+
+            </aside>
+
+        </div>
+
+    </main>
+</body>
+</html>

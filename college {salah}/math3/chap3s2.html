@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3AC Mathématiques – Repère dans le plan, droite et systèmes</title>
+    <link rel="stylesheet" href="chap.css">
+</head>
+<body>
+
+<header>
+    <h1>Chapitre 3 : Repère dans le plan, droite et systèmes</h1>
+    <p>Mathématiques – 3ème année collège (Semestre 2)</p>
+</header>
+
+ 
+<main>
+
+<section id="definition">
+    <h2>Définition</h2>
+    <p>Dans un <mark>repère</mark> (O, I, J) (souvent orthonormé), tout point a des coordonnées (x<sub>A</sub> ; y<sub>A</sub>), toute droite non parallèle à l'axe des ordonnées a une <mark>équation réduite</mark> y = mx + p, et un <mark>système de deux équations du premier degré à deux inconnues</mark> permet de trouver un couple (x ; y) vérifiant les deux égalités simultanément.</p>
+</section>
+
+<section id="schema">
+    <h2>Outils analytiques dans le plan</h2>
+    <ol class="etapes">
+        <li>
+            <article>
+                <h3>Coordonnées d'un vecteur, milieu et distance</h3>
+                <p>Pour A(x<sub>A</sub> ; y<sub>A</sub>) et B(x<sub>B</sub> ; y<sub>B</sub>) : le vecteur AB a pour coordonnées (x<sub>B</sub> - x<sub>A</sub> ; y<sub>B</sub> - y<sub>A</sub>), et le milieu K de [AB] a pour coordonnées ((x<sub>A</sub> + x<sub>B</sub>)/2 ; (y<sub>A</sub> + y<sub>B</sub>)/2). Dans un repère orthonormé : AB = &radic;((x<sub>B</sub> - x<sub>A</sub>)<sup>2</sup> + (y<sub>B</sub> - y<sub>A</sub>)<sup>2</sup>).</p>
+                <p class="ex">Exemple : si A(1 ; 2) et B(3 ; 6), alors AB(2 ; 4) et le milieu de [AB] est (2 ; 4).</p>
+            </article>
+        </li>
+        <li>
+            <article>
+                <h3>Équation réduite d'une droite (y = mx + p)</h3>
+                <p><b>m</b> est le coefficient directeur (ou pente) et <b>p</b> est l'ordonnée à l'origine. Deux droites non parallèles à l'axe des ordonnées sont parallèles si et seulement si elles ont le même coefficient directeur (m<sub>1</sub> = m<sub>2</sub>) ; dans un repère orthonormé, elles sont perpendiculaires si m<sub>1</sub> &times; m<sub>2</sub> = -1.</p>
+                <p class="ex">Calcul de m : m = (y<sub>B</sub> - y<sub>A</sub>) / (x<sub>B</sub> - x<sub>A</sub>) (avec x<sub>B</sub> &ne; x<sub>A</sub>).</p>
+            </article>
+        </li>
+        <li>
+            <article>
+                <h3>Résolution d'un système linéaire</h3>
+                <p>On résout un système de deux équations à deux inconnues x et y par substitution ou par combinaison linéaire (addition de multiples des équations pour éliminer une inconnue).</p>
+                <p class="ex">Interprétation graphique : le couple solution correspond aux coordonnées du point d'intersection des deux droites.</p>
+            </article>
+        </li>
+    </ol>
+</section>
+
+<section id="elements">
+    <h2>Notions clés</h2>
+    <dl>
+        <dt>Coefficient directeur (m)</dt>
+        <dd>Indique l'inclinaison de la droite : si m &gt; 0 la droite « monte », si m &lt; 0 elle « descend ».</dd>
+        <dt>Couple solution (x ; y)</dt>
+        <dd>Paire de nombres qui rend vraies à la fois la première et la deuxième équation du système.</dd>
+    </dl>
+</section>
+
+<section id="temps">
+    <h2>Formules et positions relatives de droites</h2>
+    <table>
+        <thead>
+            <tr><th>Notion</th><th>Formule / Critère</th><th>Condition</th></tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Coordonnées du vecteur AB</td>
+                <td>(x<sub>B</sub> - x<sub>A</sub> ; y<sub>B</sub> - y<sub>A</sub>)</td>
+                <td>Tout repère</td>
+            </tr>
+            <tr>
+                <td>Droites parallèles</td>
+                <td>m<sub>1</sub> = m<sub>2</sub></td>
+                <td>Droites non verticales</td>
+            </tr>
+            <tr>
+                <td>Droites perpendiculaires</td>
+                <td>m<sub>1</sub> &times; m<sub>2</sub> = -1</td>
+                <td>Repère orthonormé</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="connecteurs">
+    <h2>Termes et formules</h2>
+    <ul class="mots">
+        <li>Repère</li>
+        <li>Coordonnées</li>
+        <li>Coefficient directeur</li>
+        <li>Ordonnée à l'origine</li>
+        <li>Système</li>
+    </ul>
+</section>
+
+<section id="exemple">
+    <h2>Exemple résolu</h2>
+    <blockquote>
+        <p><b>Système :</b> x + y = 5 et x - y = 1.</p>
+        <p><b>Solution :</b> En additionnant les deux équations : 2x = 6 &rArr; x = 3, puis y = 5 - 3 = 2 ; le couple solution est (3 ; 2).</p>
+    </blockquote>
+</section>
+
+</main>
+
+<aside>
+    <p><b>Remarque :</b> Vérifie toujours le couple (x ; y) trouvé dans les deux équations initiales du système.</p>
+</aside>
+
+<footer>
+    <p>3AC Mathématiques – Chapitre 3 (Semestre 2) | <a href="math3.html">Retour à l'index Mathématiques</a></p>
+</footer>
+
+</body>
+</html>
